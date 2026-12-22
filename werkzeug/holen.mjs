@@ -49,7 +49,7 @@ export async function speichere(ordner, { quelle, datei, stand, eintraege, heute
   await mkdir(dirname(ziel), { recursive: true });
   await schreibeJson(ziel, eintraege);
   eintrag.stand = stand;
-  eintrag.abgerufen = heute.toISOString().slice(0, 10);
+  eintrag.abgerufen = heute.toLocaleDateString("sv-SE");
   await schreibeJson(join(ordner, "quellen.json"), quellen);
   return true;
 }

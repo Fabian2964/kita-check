@@ -20,7 +20,7 @@ export function liesCsv(text, spalten) {
 // "Göttingen, Landkreis" → "Landkreis Göttingen", "Kiel, kreisfreie Stadt" → "Kiel"
 export function kreisname(roh) {
   const [name, art = ""] = roh.split(",").map(t => t.trim());
-  if (!/^(Landkreis|Kreis)$/.test(art) || /^(Städteregion|Region|Regionalverband)\b/.test(name)) return name;
+  if (!/^(Landkreis|Kreis|Regionalverband)$/.test(art) || /^(Städteregion|Region)\b/.test(name)) return name;
   return `${art} ${name}`;
 }
 
