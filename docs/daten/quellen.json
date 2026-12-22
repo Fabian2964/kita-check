@@ -1,0 +1,122 @@
+[
+ {
+  "id": "kita",
+  "name": "Statistische Ämter des Bundes und der Länder: Kindertagesbetreuung nach Kreisen",
+  "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Soziales/Kindertagesbetreuung/kindertagesbetreuung-karte.html",
+  "rolle": "Hauptdaten",
+  "lizenz": {
+   "name": "Nutzung mit Quellenangabe gestattet",
+   "url": "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html",
+   "status": "frei"
+  },
+  "stand": "2026-03-01",
+  "abgerufen": "2026-12-23",
+  "rhythmus": "jährlich, Ende des Jahres",
+  "hoechstalterMonate": 22
+ },
+ {
+  "id": "bedarf",
+  "name": "Deutsches Jugendinstitut: Kinderbetreuungsreport 2026, Studie 1, Abbildung 1.1",
+  "url": "https://landesfamilienrat.de/wp-content/uploads/2026/07/Kinderbetreuungsreport_2026_Studie1_Bedarfe_U3U6.pdf",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Einzelne Zahlen als Zitat mit Quellenangabe",
+   "url": "https://www.gesetze-im-internet.de/urhg/__51.html",
+   "status": "frei"
+  },
+  "stand": "2025",
+  "abgerufen": "2026-12-23",
+  "rhythmus": "jährlich, Sommer",
+  "hoechstalterMonate": 20
+ },
+ {
+  "id": "personal",
+  "name": "Statistisches Bundesamt: Personal-Kind-Schlüssel nach Ländern",
+  "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Soziales/Kindertagesbetreuung/Tabellen/liste-personal-kind-schluessel.html",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Nutzung mit Quellenangabe gestattet",
+   "url": "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html",
+   "status": "frei"
+  },
+  "stand": "2025-03-01",
+  "abgerufen": "2026-12-23",
+  "rhythmus": "jährlich",
+  "hoechstalterMonate": 30
+ },
+ {
+  "id": "ganztagsbericht",
+  "name": "Bundesregierung: Vierter Bericht zum Ganztagsausbau, Bundestagsdrucksache 21/9801",
+  "url": "https://dserver.bundestag.de/btd/21/098/2109801.pdf",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Amtliches Werk, § 5 UrhG",
+   "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+   "status": "frei"
+  },
+  "stand": "2025-07",
+  "abgerufen": "2026-12-23",
+  "rhythmus": "jährlich, Dezember",
+  "hoechstalterMonate": 30
+ },
+ {
+  "id": "sgb8-24",
+  "name": "§ 24 SGB VIII: Anspruch auf Betreuung",
+  "url": "https://www.gesetze-im-internet.de/sgb_8/__24.html",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Amtliches Werk, § 5 UrhG",
+   "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+   "status": "frei"
+  },
+  "stand": "2026-12",
+  "abgerufen": "2026-12-23",
+  "rhythmus": "bei Gesetzesänderung",
+  "hoechstalterMonate": 14
+ },
+ {
+  "id": "grenzen",
+  "name": "GeoBasis-DE / BKG: Kreisgrenzen, vereinfacht",
+  "url": "https://gdz.bkg.bund.de/index.php/default/open-data.html",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Datenlizenz Deutschland, Namensnennung 2.0, Daten verändert",
+   "url": "https://www.govdata.de/dl-de/by-2-0",
+   "status": "frei"
+  },
+  "stand": "2026-01-01",
+  "abgerufen": "2026-12-23",
+  "rhythmus": "jährlich",
+  "hoechstalterMonate": 30
+ },
+ {
+  "id": "gemeinden",
+  "name": "Statistisches Bundesamt: Gemeindeverzeichnis",
+  "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Datenlizenz Deutschland, Namensnennung 2.0",
+   "url": "https://www.govdata.de/dl-de/by-2-0",
+   "status": "frei"
+  },
+  "stand": "2025-12-31",
+  "abgerufen": "2026-12-21",
+  "rhythmus": "jährlich",
+  "hoechstalterMonate": 30
+ },
+ {
+  "id": "plz",
+  "name": "OpenStreetMap-Mitwirkende: Postleitzahlgebiete, Zuordnung zu Kreisen über den Zensus 2022",
+  "url": "https://www.openstreetmap.org/copyright",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Open Database License (ODbL)",
+   "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "status": "frei"
+  },
+  "stand": "2026-12-21",
+  "abgerufen": "2026-12-21",
+  "rhythmus": "laufend",
+  "hoechstalterMonate": 36
+ }
+]

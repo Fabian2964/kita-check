@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Kita und Ganztag: Wie gut ist mein Kreis für Familien?</title>
+<link rel="icon" href="symbol.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Kita und Ganztag: Wie gut ist mein Kreis für Familien?</h1>
+  <p>AUSFÜLLEN: ein Satz zum Nutzen. Ohne Anmeldung, nichts verlässt Ihr Gerät.</p>
+</header>
+<p id="warnung" class="karte warnung" role="status" hidden>Diese Daten sind älter als vorgesehen. Bitte nutzen Sie das Ergebnis nur als Anhaltspunkt.</p>
+<div class="spalten">
+<form id="form" autocomplete="off" novalidate>
+  <h2>Ihre Angaben</h2>
+  <div class="gruppe">
+    <label>Betrag <span><input id="betrag" inputmode="decimal" value="1.000"> €</span></label>
+  </div>
+</form>
+<section aria-live="polite" aria-label="Ergebnis">
+  <div class="karte haupt">
+    <p>Ihr Ergebnis</p>
+    <p class="gross" id="wert">–</p>
+    <p class="hinweis" id="erklaerung"></p>
+  </div>
+</section>
+</div>
+<details>
+  <summary>Methodik, Quellen und Grenzen</summary>
+  <p>AUSFÜLLEN: wie gerechnet wird und was nicht berücksichtigt ist.</p>
+  <ul id="quellen"></ul>
+</details>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
