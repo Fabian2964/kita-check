@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Wie viele Kinder in Ihrem Kreis einen Kitaplatz haben, im Vergleich mit den Nachbarkreisen, dem Land und Deutschland.">
+<title>Kita und Ganztag: Wie gut ist mein Kreis für Familien?</title>
+<link rel="icon" href="symbol.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Wie gut ist mein Kreis für Familien?</h1>
+  <p>So viele Kinder werden bei Ihnen in Kita oder Tagespflege betreut. Ohne Anmeldung, nichts verlässt Ihr Gerät.</p>
+</header>
+<p id="warnung" class="karte warnung" role="status" hidden>Diese Daten sind älter als vorgesehen. Bitte nutzen Sie das Ergebnis nur als Anhaltspunkt.</p>
+<form id="form" autocomplete="off" novalidate>
+  <div class="suche">
+    <label for="ort">Ort, Postleitzahl oder Kreis</label>
+    <input id="ort" type="text" role="combobox" aria-expanded="false" aria-controls="treffer" aria-autocomplete="list" enterkeyhint="search" spellcheck="false" placeholder="z. B. 61348 oder Göttingen">
+    <ul id="treffer" role="listbox" aria-label="Vorschläge" hidden></ul>
+    <p id="suche-status" class="hinweis" role="status"></p>
+  </div>
+  <fieldset>
+    <legend>Alter des Kindes</legend>
+    <div class="segment">
+      <label><input type="radio" name="alter" value="a1" checked><span>1 Jahr</span></label>
+      <label><input type="radio" name="alter" value="a2"><span>2 Jahre</span></label>
+      <label><input type="radio" name="alter" value="a3"><span>3 bis 5</span></label>
+    </div>
+  </fieldset>
+</form>
+<div class="spalten">
+<div>
+<section aria-labelledby="gebiet">
+  <div class="karte haupt" aria-live="polite">
+    <h2 id="gebiet">Deutschland</h2>
+    <p class="gross" id="wert">–</p>
+    <p id="erklaerung"></p>
+    <p id="urteil" class="urteil"></p>
+  </div>
+  <div class="karte">
+    <ul id="vergleich" class="balken"></ul>
+    <p class="hinweis" id="ganztags"></p>
+    <p class="hinweis">Eine niedrige Quote kann an fehlenden Plätzen liegen oder daran, dass Eltern später starten.</p>
+    <p class="hinweis" id="ueber100" hidden>Rechnerisch <span id="rechnerisch"></span>. Mehr als 100 sind möglich, etwa wenn Kinder aus Nachbarkreisen hier in die Kita gehen.</p>
+  </div>
+</section>
+<section id="nachbarn" aria-labelledby="nachbarn-titel" hidden>
+  <h2 id="nachbarn-titel">Ihre Nachbarkreise</h2>
+  <div class="karte"><ul id="nachbarliste" class="balken tippbar"></ul></div>
+</section>
+</div>
+<section aria-labelledby="karte-titel" class="kartenteil">
+  <div class="karte">
+    <h2 id="karte-titel">Alle Kreise im Vergleich</h2>
+    <svg id="landkarte" aria-hidden="true"></svg>
+    <p id="kartenzeile">Tippen Sie auf einen Kreis.</p>
+    <ul id="legende" class="legende" aria-label="Legende: Anteil betreuter Kinder"></ul>
+  </div>
+</section>
+</div>
+<div class="spalten">
+<section aria-labelledby="land-titel">
+  <div class="karte">
+    <h2 id="land-titel"></h2>
+    <p id="wunsch-text"></p>
+    <ul id="wunsch" class="balken"></ul>
+    <h3>Kinder je Fachkraft</h3>
+    <p id="personal"></p>
+    <p class="hinweis">Diese Zahlen zeigen wir je Land, Stand 2025.</p>
+  </div>
+</section>
+<section aria-labelledby="schule-titel">
+  <div class="karte">
+    <h2 id="schule-titel">Und nach der Kita?</h2>
+    <p>Kinder, die seit Sommer 2026 in die Schule kommen, haben bis zum Beginn der fünften Klasse Anspruch auf Betreuung: <strong><span id="stunden"></span> Stunden an Werktagen</strong>, Unterricht eingerechnet.</p>
+    <p id="schule"></p>
+    <p class="hinweis">Das Land kann bis zu vier Wochen Schließzeit in den Ferien festlegen. Bundesweit vergleichbare Zahlen je Kreis haben wir nicht gefunden.</p>
+  </div>
+</section>
+</div>
+<details class="methodik">
+  <summary>Methodik, Quellen und Grenzen</summary>
+  <p>Gezählt werden Kinder in Kitas und in öffentlich geförderter Tagespflege am Stichtag <span id="stichtag"></span>, geteilt durch alle Kinder des Alters im Kreis. Die Werte für Länder und Deutschland berechnen wir aus den Kreisen. Sie stimmen auf höchstens 0,1 Prozentpunkte mit den amtlichen Quoten überein.</p>
+  <p><strong>Eine Quote ist kein Zeugnis.</strong> Ein niedriger Wert kann an fehlenden Plätzen liegen, aber auch daran, dass Eltern ihr Kind später anmelden. Freie Plätze, Wartelisten, Gebühren und die Qualität einzelner Kitas zeigt die Statistik nicht. Fragen Sie dafür Ihr Jugendamt.</p>
+  <p>Ganztags heißt hier: mehr als sieben Stunden durchgehend am Tag. Für Ein- und Zweijährige gibt es diesen Wert nur für alle unter drei Jahren zusammen.</p>
+  <p>Was Eltern wünschen, stammt aus einer Befragung des Deutschen Jugendinstituts mit rund 9.500 Eltern. Die Werte sind gerundet und für kleine Länder ungenauer. Die Zahl der Kinder je Fachkraft rechnet Arbeits- und Betreuungszeiten ein, ohne die Kita-Leitung. Urlaub und Krankheit sind nicht abgezogen.</p>
+  <p>Nachbarkreise haben eine gemeinsame Grenze. Die Karte teilt alle Kreise in fünf etwa gleich große Gruppen.</p>
+  <ul id="quellen"></ul>
+</details>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "id": "kita-check",
+  "titel": "Kita und Ganztag: Wie gut ist mein Kreis für Familien?",
+  "kernfrage": "Wie viele Kinder im Alter meines Kindes werden in meinem Kreis betreut, und wie steht er im Vergleich da?",
+  "eingabe": "Ort, Postleitzahl oder Kreis, dazu das Alter des Kindes",
+  "zusatznutzen": "Suche nach Ort und Postleitzahl statt nur nach Kreisnamen, Werte für das Alter des eigenen Kindes, sofortiger Vergleich mit Nachbarkreisen, Land und Deutschland und dazu, was Eltern im Land wünschen.",
+  "freigabe": { "von": "Fabian", "am": "2026-12-23" }
+}
