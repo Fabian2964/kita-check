@@ -90,6 +90,27 @@ test("sagt, wenn nichts gefunden wird", async ({ page }) => {
   await expect(page.locator("#gebiet")).toHaveText("Deutschland");
 });
 
+test("lässt nach erfolgloser Suche keinen alten Kreis stehen", async ({ page }) => {
+  await page.goto("/#06434");
+  await expect(page.locator("#gebiet")).toHaveText("Hochtaunuskreis");
+  await page.getByRole("combobox").fill("xyzxyz");
+  await expect(page.locator("#suche-status")).toContainText("Nichts gefunden");
+  await expect(page.locator("#gebiet")).toHaveText("Deutschland");
+  await expect(page).not.toHaveURL(/#/);
+});
+
+test("zeigt Stichtag, Anspruch und Elternwunsch zum Alter", async ({ page }) => {
+  await page.goto("/#06434");
+  await expect(page.locator("#stand")).toHaveText("1. März 2026");
+  await expect(page.locator("#anspruch")).toContainText("Vom ersten bis zum dritten Geburtstag");
+  await expect(page.locator("#wunsch-text")).toHaveText("In Hessen wünschen sich 63 von 100 Eltern Einjähriger einen Platz. Betreut werden 38 von 100 Einjährigen.");
+  await page.getByLabel("2 Jahre").check();
+  await expect(page.locator("#wunsch-text")).toContainText("80 von 100 Eltern Zweijähriger");
+  await page.getByLabel("3 bis 5").check();
+  await expect(page.locator("#anspruch")).toContainText("bis zur Einschulung");
+  await expect(page.locator("#wunsch-text")).toHaveText("In Deutschland wünschen sich 98 von 100 Eltern Dreijähriger einen Platz. Betreut werden in Hessen 96 von 100 Drei- bis Fünfjährigen.");
+});
+
 test("bleibt mit offener Vorschlagsliste barrierefrei", async ({ page }) => {
   await page.goto("/#06434");
   await page.getByRole("combobox").fill("neu");

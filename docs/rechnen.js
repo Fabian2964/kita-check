@@ -41,6 +41,21 @@ export const stufe = (wert, grenzen) => grenzen.filter(g => wert >= g).length;
 export const normal = t => t.toLowerCase().replaceAll("ß", "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
   .replace(/[^a-z0-9]+/g, " ").trim();
 
+// Schreibweisen, unter denen ein Name gefunden wird: "Göttingen" auch als "Goettingen", "St." auch als "Sankt".
+function schreibweisen(name) {
+  const klein = name.toLowerCase();
+  const formen = [klein, klein.replaceAll("ä", "ae").replaceAll("ö", "oe").replaceAll("ü", "ue")].map(normal);
+  return [...new Set(formen.flatMap(f => [f, f.replace(/\bst /g, "sankt "), f.replace(/\bsankt /g, "st ")]))];
+}
+
+// Stadtteile stehen nicht im Gemeindeverzeichnis. Für die beiden größten Städte kennen wir die Bezirke und die Altbezirke Berlins.
+const STADTTEILE = {
+  "11000": ["Charlottenburg", "Friedrichshain", "Hellersdorf", "Hohenschönhausen", "Köpenick", "Kreuzberg", "Lichtenberg", "Marzahn", "Mitte",
+    "Neukölln", "Pankow", "Prenzlauer Berg", "Reinickendorf", "Schöneberg", "Spandau", "Steglitz", "Tempelhof", "Tiergarten", "Treptow",
+    "Wedding", "Weißensee", "Wilmersdorf", "Zehlendorf"].map(n => [n, `Berlin-${n}`]),
+  "02000": ["Altona", "Bergedorf", "Eimsbüttel", "Harburg", "Mitte", "Nord", "Wandsbek"].map(n => [n, `Hamburg-${n}`]),
+};
+
 // Sucht Postleitzahl, Kreis oder Gemeinde. Liefert höchstens zehn Treffer { id, name, ort }.
 export function suche(text, kreise, { plz, orte }, hoechstens = 10) {
   const t = normal(text);
@@ -51,16 +66,23 @@ export function suche(text, kreise, { plz, orte }, hoechstens = 10) {
   }
   if (t.length < 2) return [];
   const treffer = [];
-  const guete = n => n === t ? 0 : n.startsWith(t) ? 1 : ` ${n}`.includes(` ${t}`) ? 2 : -1;
+  // 0 gleich, 1 Anfang des Namens, 2 Anfang eines Worts, sonst unendlich
+  const guete = n => Math.min(...schreibweisen(n).map(f => f === t ? 0 : f.startsWith(t) ? 1 : ` ${f}`.includes(` ${t}`) ? 2 : Infinity));
   for (const k of kreise) {
     // "München" soll die Stadt vor dem Landkreis zeigen.
     const kurz = k.name.replace(/^(Landkreis|Kreis|Region|Städteregion|Regionalverband) /, "");
-    const g = [guete(normal(k.name)) * 10, guete(normal(kurz)) * 10 + (kurz === k.name ? 0 : 2)].filter(x => x >= 0);
-    if (g.length) treffer.push({ id: k.id, name: k.name, ort: null, g: Math.min(...g), n: 0 });
+    // "Halle" und "Frankfurt" sollen die Großstädte finden, bei gleichem Namen die größere zuerst.
+    const stamm = kurz.replace(/ (\(|am |an der |im |in der ).*$/, "");
+    const g = Math.min(guete(k.name) * 10, Math.min(guete(kurz), guete(stamm)) * 10 + (kurz === k.name ? 0 : 2));
+    if (g < Infinity) treffer.push({ id: k.id, name: k.name, ort: null, g, n: -k.a3[0] });
+    for (const [teil, voll] of STADTTEILE[k.id] ?? []) {
+      const gt = Math.min(guete(teil), guete(voll)) * 10 + 3;
+      if (gt < Infinity) treffer.push({ id: k.id, name: k.name, ort: voll, g: gt, n: 0 });
+    }
     (orte[k.id] ?? []).forEach((o, i) => {
-      const go = guete(normal(o));
+      const go = guete(o);
       // Die kreisfreie Stadt steht schon als Kreis in der Liste.
-      if (go >= 0 && !(orte[k.id].length === 1)) treffer.push({ id: k.id, name: k.name, ort: o, g: go * 10 + 1, n: i });
+      if (go < Infinity && !(orte[k.id].length === 1)) treffer.push({ id: k.id, name: k.name, ort: o, g: go * 10 + 1, n: i });
     });
   }
   return treffer.sort((a, b) => a.g - b.g || a.n - b.n || (a.ort ?? a.name).localeCompare(b.ort ?? b.name, "de"))
