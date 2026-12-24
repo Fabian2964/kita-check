@@ -38,8 +38,15 @@ test("Kreise, Karte und Orte passen zusammen", () => {
 
 test("jede Länderangabe ist vollständig", () => {
   const erwartet = [...Object.keys(AMTLICH).filter(Boolean), "de"].sort();
-  for (const name of ["wunschU3", "nutzungU3", "jeFachkraftU3", "jeFachkraftAb3"]) assert.deepEqual(Object.keys(werte[name].wert).sort(), erwartet);
-  for (const land of erwartet) assert.ok(werte.wunschU3.wert[land] > werte.nutzungU3.wert[land], land);
+  for (const name of ["wunschEinjaehrige", "wunschZweijaehrige", "jeFachkraftU3", "jeFachkraftAb3"]) assert.deepEqual(Object.keys(werte[name].wert).sort(), erwartet);
+  // Wunsch aller Eltern mit Kind unter drei, Kinderbetreuungsreport 2026, Abbildung 1.1. Er liegt nahe am Mittel der drei
+  // Altersjahre, und unter einem Jahr wünschen nur wenige einen Platz. So fallen vertauschte Länder auf.
+  const unterDrei = { "01": 52, "02": 53, "03": 49, "04": 51, "05": 48, "06": 49, "07": 49, "08": 45, "09": 43, 10: 53, 11: 58, 12: 63, 13: 64, 14: 58, 15: 66, 16: 61, de: 49 };
+  for (const land of erwartet) {
+    const [eins, zwei] = [werte.wunschEinjaehrige.wert[land], werte.wunschZweijaehrige.wert[land]];
+    const unterEins = 3 * unterDrei[land] - eins - zwei;
+    assert.ok(eins < zwei && unterEins >= 0 && unterEins <= 16, `${land}: ${unterEins}`);
+  }
 });
 
 const drei = [
@@ -67,6 +74,17 @@ test("findet Orte, Kreise und Postleitzahlen", () => {
   assert.equal(erster("göttingen").id, "03159");
   assert.equal(erster("Landkreis München").id, "09184");
   assert.equal(erster("Hanau").id, "06415");
+  assert.equal(erster("Goettingen").id, "03159");
+  assert.equal(erster("Muenchen").id, "09162");
+  assert.equal(erster("Sankt Ingbert").id, "10045");
+  assert.equal(erster("St. Augustin").id, "05382");
+  assert.equal(erster("Halle").id, "15002");
+  assert.equal(erster("Frankfurt").id, "06412");
+  assert.equal(erster("Offenbach").id, "06413");
+  assert.deepEqual(erster("Kreuzberg"), { id: "11000", name: "Berlin", ort: "Berlin-Kreuzberg" });
+  assert.equal(erster("Berlin Pankow").id, "11000");
+  assert.equal(erster("Altona").id, "02000");
+  assert.equal(erster("Berlin").ort, null);
   assert.deepEqual(suche("613", kreise, orte), []);
   assert.deepEqual(suche("xyzxyz", kreise, orte), []);
   assert.deepEqual(suche("m", kreise, orte), []);

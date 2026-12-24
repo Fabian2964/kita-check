@@ -11,6 +11,11 @@ const svg = (name, angaben) => {
 const eins = n => n.toLocaleString("de-DE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const ganz = n => n > 100 ? "über 100 %" : `${Math.round(n)} %`;
 const KINDER = { a1: "der Einjährigen", a2: "der Zweijährigen", a3: "der Drei- bis Fünfjährigen" };
+// § 24 SGB VIII, Absatz 2 und 3
+const ANSPRUCH = {
+  u3: "Vom ersten bis zum dritten Geburtstag gilt das für Kita oder Tagespflege. Ansprechpartner ist Ihr Jugendamt.",
+  a3: "Vom dritten Geburtstag bis zur Einschulung gilt das für die Kita. Ansprechpartner ist Ihr Jugendamt.",
+};
 const OSTEN = ["11", "12", "13", "14", "15", "16"];
 
 async function lade(datei) {
@@ -56,6 +61,8 @@ function zeige() {
   $("urteil").textContent = k ? urteil(k, feld) : "Suchen Sie Ihren Ort und vergleichen Sie.";
   $("urteil").classList.toggle("leise", !k);
 
+  $("anspruch").textContent = ANSPRUCH[feld] ?? ANSPRUCH.u3;
+
   const zeilen = [];
   if (k) zeilen.push(balken(k.name, wert, { eigen: true }));
   if (k && imLand.length > 1) zeilen.push(balken(LAENDER[land], quote(imLand, feld)));
@@ -75,16 +82,19 @@ function zeige() {
   $("nachbarliste").replaceChildren(...[...nachbarn, k].filter(Boolean).sort((a, b) => b[feld][1] - a[feld][1])
     .map(x => balken(x.name, x[feld][1], x === k ? { eigen: true } : { wahl: x.id })));
 
-  zeigeLand(land, feld);
+  zeigeLand(land, feld, quote(imLand, feld));
   faerbe(feld);
 }
 
-function zeigeLand(land, feld) {
+function zeigeLand(land, feld, betreut) {
   const w = werte.werte, s = land ?? "de", wo = land ? LAENDER[land] : "Deutschland", im = land === "10" ? "Im Saarland" : `In ${wo}`;
-  const wunsch = w.wunschU3.wert[s], nutzung = w.nutzungU3.wert[s];
-  $("land-titel").textContent = `Was Eltern in ${wo} wünschen`.replace("in Saarland", "im Saarland");
-  $("wunsch-text").textContent = `${im} wünschen sich ${wunsch} von 100 Eltern mit Kind unter drei einen Platz. ${nutzung} nutzen einen.`;
-  $("wunsch").replaceChildren(balken("Wunsch", wunsch), balken("Genutzt", nutzung, { eigen: true }));
+  // Ab drei Jahren liegt der Wunsch überall nahe 100. Dort zeigen wir nur den Wert für Deutschland.
+  const jeLand = feld !== "a3", wunsch = jeLand ? w[feld === "a1" ? "wunschEinjaehrige" : "wunschZweijaehrige"].wert[s] : w.wunschDreijaehrige.wert;
+  $("land-titel").textContent = `Was Eltern in ${jeLand ? wo : "Deutschland"} wünschen`.replace("in Saarland", "im Saarland");
+  $("wunsch-text").textContent = `${jeLand ? im : "In Deutschland"} wünschen sich ${wunsch} von 100 Eltern ${{ a1: "Einjähriger", a2: "Zweijähriger", a3: "Dreijähriger" }[feld]} einen Platz.` +
+    ` Betreut werden ${jeLand ? "" : `${im.replace("I", "i")} `}${Math.round(betreut)} von 100 ${{ a1: "Einjährigen", a2: "Zweijährigen", a3: "Drei- bis Fünfjährigen" }[feld]}.`;
+  $("wunsch").replaceChildren(balken(jeLand ? "Wunsch" : "Wunsch in Deutschland", wunsch),
+    balken(jeLand ? "Betreut" : `Betreut in ${wo}`.replace("in Saarland", "im Saarland"), betreut, { eigen: true }));
   const satz = feld === "a3" ? w.jeFachkraftAb3.wert : w.jeFachkraftU3.wert;
   $("personal").textContent = `${feld === "a3" ? "Ab drei Jahren" : "Unter drei Jahren"} kommen rechnerisch ${eins(satz[s])} Kinder auf eine Fachkraft` +
     (land ? `, in Deutschland ${eins(satz.de)}.` : ".") + " Weniger Kinder je Fachkraft heißt mehr Zeit für jedes.";
@@ -149,6 +159,11 @@ function uebernimm(t) {
   schliesse();
   waehle(t.id);
 }
+function verwerfe() {
+  gewaehlt = null;
+  history.replaceState(null, "", location.pathname + location.search);
+  zeige();
+}
 function schlageVor() {
   const text = $("ort").value;
   treffer = suche(text, kreise, orte);
@@ -163,8 +178,10 @@ function schlageVor() {
   markiere(-1);
   $("treffer").hidden = !treffer.length;
   $("ort").setAttribute("aria-expanded", String(treffer.length > 0));
-  const leer = !treffer.length && (/^\s*\d{5}\s*$/.test(text) || (!/^\s*\d/.test(text) && text.trim().length > 2));
-  $("suche-status").textContent = leer ? "Nichts gefunden. Bitte prüfen Sie die Schreibweise oder wählen Sie den Kreis auf der Karte." : "";
+  const leer = !treffer.length && (/^\s*\d{5,}\s*$/.test(text) || (!/^\s*\d/.test(text) && text.trim().length > 2));
+  $("suche-status").textContent = leer ? "Nichts gefunden. Bitte prüfen Sie die Schreibweise oder wählen Sie den Kreis auf der Karte. Bei einem Stadtteil hilft der Name der Stadt." : "";
+  // Sonst stünde unter der erfolglosen Suche noch der Kreis von vorher.
+  if (leer && gewaehlt) verwerfe();
   // Eine Postleitzahl in nur einem Kreis braucht keinen weiteren Schritt.
   if (treffer.length === 1 && /^\s*\d{5}\s*$/.test(text)) {
     schliesse();
@@ -182,7 +199,9 @@ try {
       Object.assign(element("a", q.lizenz.name), { href: q.lizenz.url, rel: "noopener" }), ".");
     return punkt;
   }));
-  $("stichtag").textContent = standText(quellen.find(q => q.id === "kita").stand);
+  const stichtag = standText(quellen.find(q => q.id === "kita").stand);
+  $("stichtag").textContent = $("stand").textContent = stichtag;
+  $("wunsch-stand").textContent = `Wunsch: Elternbefragung ${standText(quellen.find(q => q.id === "bedarf").stand)}. Betreut: amtliche Quote, ${stichtag}.`;
   $("warnung").hidden = !(quellen.some(q => q.rolle === "Hauptdaten" && zuAlt(q)) || ueberfaellig(werte.pruefenBis));
 
   zeichne();

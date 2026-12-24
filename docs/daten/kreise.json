@@ -4049,7 +4049,7 @@
  },
  {
   "id": "08119",
-  "name": "Landkreis Rems-Murr-Kreis",
+  "name": "Rems-Murr-Kreis",
   "u3": [
    3017,
    26.4
@@ -4115,7 +4115,7 @@
  },
  {
   "id": "08126",
-  "name": "Landkreis Hohenlohekreis",
+  "name": "Hohenlohekreis",
   "u3": [
    780,
    24.6
@@ -4159,7 +4159,7 @@
  },
  {
   "id": "08128",
-  "name": "Landkreis Main-Tauber-Kreis",
+  "name": "Main-Tauber-Kreis",
   "u3": [
    1008,
    30.3
@@ -4203,7 +4203,7 @@
  },
  {
   "id": "08136",
-  "name": "Landkreis Ostalbkreis",
+  "name": "Ostalbkreis",
   "u3": [
    2284,
    27
@@ -4357,7 +4357,7 @@
  },
  {
   "id": "08225",
-  "name": "Landkreis Neckar-Odenwald-Kreis",
+  "name": "Neckar-Odenwald-Kreis",
   "u3": [
    986,
    27.5
@@ -4379,7 +4379,7 @@
  },
  {
   "id": "08226",
-  "name": "Landkreis Rhein-Neckar-Kreis",
+  "name": "Rhein-Neckar-Kreis",
   "u3": [
    4760,
    35.3
@@ -4445,7 +4445,7 @@
  },
  {
   "id": "08236",
-  "name": "Landkreis Enzkreis",
+  "name": "Enzkreis",
   "u3": [
    1523,
    28.5
@@ -4555,7 +4555,7 @@
  },
  {
   "id": "08317",
-  "name": "Landkreis Ortenaukreis",
+  "name": "Ortenaukreis",
   "u3": [
    4089,
    34.8
@@ -4599,7 +4599,7 @@
  },
  {
   "id": "08326",
-  "name": "Landkreis Schwarzwald-Baar-Kreis",
+  "name": "Schwarzwald-Baar-Kreis",
   "u3": [
    1612,
    28.1
@@ -4753,7 +4753,7 @@
  },
  {
   "id": "08417",
-  "name": "Landkreis Zollernalbkreis",
+  "name": "Zollernalbkreis",
   "u3": [
    1450,
    29.4
@@ -4797,7 +4797,7 @@
  },
  {
   "id": "08425",
-  "name": "Landkreis Alb-Donau-Kreis",
+  "name": "Alb-Donau-Kreis",
   "u3": [
    1347,
    23.9
@@ -4841,7 +4841,7 @@
  },
  {
   "id": "08435",
-  "name": "Landkreis Bodenseekreis",
+  "name": "Bodenseekreis",
   "u3": [
    1702,
    30.5

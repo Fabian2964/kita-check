@@ -1,4 +1,4 @@
-# Kita und Ganztag: Wie gut ist mein Kreis für Familien?
+# Wie viele Kinder haben in meinem Kreis einen Kitaplatz?
 
 Ort oder Postleitzahl eingeben und sehen, wie viele Kinder im Alter des eigenen Kindes im Kreis betreut werden, verglichen mit Nachbarkreisen, Land und Deutschland. Statische Seite in `docs/`, alle Eingaben bleiben im Browser.
 
@@ -21,7 +21,8 @@ Bekannte Lücken:
 - Ganztag für Ein- und Zweijährige nur für alle unter drei zusammen
 - Zuordnung von Postleitzahlen zu Kreisen über Einwohner im Zensus-Raster. Postfächer und Großempfänger fehlen
 - Quoten über 100 Prozent bei Drei- bis Fünfjährigen in einigen Städten
-- Die Werte des Deutschen Jugendinstituts stehen nur in einem Diagramm (Abbildung 1.1). Alle Länderwerte sind am 23. Dezember 2026 mit dem Original abgeglichen
+- Die Werte des Deutschen Jugendinstituts stehen nur in Diagrammen (Abbildungen 1.3 und 1.4) und sind aus dem Text der PDF-Datei übernommen. Ein Test vergleicht sie mit den Werten für alle unter drei Jahren (Abbildung 1.1)
+- Stadtteile findet die Suche nur für Berlin und Hamburg, die Liste steht in `docs/rechnen.js`
 
 ### Aktualisieren
 

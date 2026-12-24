@@ -29,6 +29,8 @@ test("bildet Kreisnamen", () => {
   assert.equal(kreisname("Kleve, Kreis"), "Kreis Kleve");
   assert.equal(kreisname("Städteregion Aachen, Kreis"), "Städteregion Aachen");
   assert.equal(kreisname("Hochtaunuskreis"), "Hochtaunuskreis");
+  assert.equal(kreisname("Enzkreis, Landkreis"), "Enzkreis");
+  assert.equal(kreisname("Rhein-Neckar-Kreis, Landkreis"), "Rhein-Neckar-Kreis");
 });
 
 test("erkennt Nachbarn und Ländergrenzen", () => {
