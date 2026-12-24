@@ -89,3 +89,31 @@ export function karte(topo, breite = 1600) {
   eintraege.sort((a, b) => a.id.localeCompare(b.id));
   return [...eintraege, { id: "grenzen", d: grenzen, masse: [breite, Math.ceil((y1 - y0) * f)] }];
 }
+
+// Baut aus den INKAR-Antworten je Kreis, Land ("06") und Deutschland ("de") einen Eintrag.
+// roh: { feld: { jahr, daten: [{ Schlüssel, Raumbezug, Wert }] } }
+export function familie(roh, kreisIds) {
+  const eintraege = new Map();
+  for (const [feld, { daten, grenzen: [von, bis] }] of Object.entries(roh)) {
+    for (const d of daten) {
+      const id = d.Raumbezug === "BU" ? "de" : d["Schlüssel"];
+      if (!/^(de|\d\d|\d{5})$/.test(id)) throw new Error(`INKAR ${feld}: Schlüssel „${id}“ unbekannt`);
+      if (typeof d.Wert !== "number" || d.Wert < von || d.Wert > bis) throw new Error(`INKAR ${id} ${feld}: unplausibel (${d.Wert})`);
+      if (!eintraege.has(id)) eintraege.set(id, { id });
+      eintraege.get(id)[feld] = Math.round(d.Wert * 10) / 10;
+    }
+  }
+  // Hanau ist seit 2026 ein eigener Kreis, INKAR kennt nur den früheren Main-Kinzig-Kreis.
+  const frueher = eintraege.get("06435");
+  if (frueher && kreisIds.includes("06415") && !eintraege.has("06415")) {
+    eintraege.set("06415", { ...frueher, id: "06415", gemeinsam: true });
+    frueher.gemeinsam = true;
+  }
+  const felder = Object.keys(roh), laender = [...new Set(kreisIds.map(id => id.slice(0, 2)))];
+  for (const id of [...kreisIds, ...laender, "de"])
+    for (const feld of felder) if (eintraege.get(id)?.[feld] === undefined) throw new Error(`INKAR ${id}: ${feld} fehlt`);
+  return [
+    ...[...eintraege.values()].sort((a, b) => a.id.localeCompare(b.id)),
+    { id: "jahre", ...Object.fromEntries(felder.map(f => [f, roh[f].jahr])) },
+  ];
+}

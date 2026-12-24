@@ -91,3 +91,17 @@ test("findet Orte, Kreise und Postleitzahlen", () => {
   assert.ok(suche("neu", kreise, orte).length === 10);
   assert.equal(normal("Weißenfels-Süd"), "weissenfels sud");
 });
+
+test("Wege und Mieten stimmen mit Veröffentlichungen überein", () => {
+  const daten = JSON.parse(readFileSync(new URL("../docs/daten/familie.json", import.meta.url), "utf8"));
+  const satz = id => daten.find(x => x.id === id), jahre = satz("jahre");
+  // BBSR-Analysen KOMPAKT 01/2025, Indikatoren zur Nahversorgung, Stand 2023: https://epflicht.ulb.uni-bonn.de/download/pdf/786806
+  if (jahre.grundschule === "2023") {
+    const { grundschule, supermarkt, hausarzt, apotheke } = satz("de");
+    assert.deepEqual([grundschule, supermarkt, hausarzt, apotheke].map(Math.round), [74, 76, 76, 67]);
+    assert.equal(Math.round(satz("11").supermarkt), 98);
+    assert.equal(Math.round(satz("13").supermarkt), 67);
+  }
+  // Bundestagsdrucksache 21/6248: München 2024 mit Neubau 21,19 Euro. https://dserver.bundestag.de/btd/21/062/2106248.pdf
+  if (jahre.miete === "2024") assert.equal(satz("09162").miete, 21);
+});

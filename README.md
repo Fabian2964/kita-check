@@ -11,13 +11,28 @@ Quellen mit Lizenz, Stand und zulässigem Alter stehen in `docs/daten/quellen.js
 | Datei | Inhalt | Aktualisierung |
 |---|---|---|
 | `kreise.json` | betreute Kinder und Quoten je Alter für alle 401 Kreise, Ganztagskinder | automatisch |
+| `familie.json` | Wege zu Grundschule, Supermarkt, Hausarztpraxis und Apotheke, Angebotsmieten je Kreis, Land und Deutschland | automatisch |
 | `karte.json` | vereinfachte Kreisgrenzen als SVG-Pfade, Nachbarkreise | automatisch |
 | `orte.json` | Postleitzahlen und Gemeinden je Kreis | von Hand, aus dem Projekt adress-check |
 | `werte.json` | Elternwunsch, Kinder je Fachkraft, Ganztag in der Grundschule | von Hand |
 
 Hauptquelle sind die CSV-Dateien hinter den [Kita-Karten der Statistischen Ämter](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Soziales/Kindertagesbetreuung/kindertagesbetreuung-karte.html), Stichtag 1. März, jährlich neu gegen Jahresende. Eine offizielle Schnittstelle ist das nicht: Ändert sich der Aufbau, bricht `werkzeug/laden.mjs` ab und die alte Fassung bleibt online.
 
+Wege und Mieten kommen aus [INKAR](https://www.inkar.de/) des BBSR, über die Schnittstelle hinter der Anwendung. Sie ist nicht dokumentiert. Fällt sie aus oder ändert sich der Aufbau, warnt `werkzeug/laden.mjs`, die alte Fassung bleibt stehen und die Kitadaten werden trotzdem aktualisiert. Die Bundeswerte sind mit den [BBSR-Analysen 01/2025](https://epflicht.ulb.uni-bonn.de/download/pdf/786806) abgeglichen.
+
+Geprüft und nicht aufgenommen (24. Dezember 2026):
+
+| Thema | Grund |
+|---|---|
+| Spielplätze | keine amtliche bundesweite Statistik gefunden. OpenStreetMap hat Zahlen, die Vollständigkeit je Kreis ist unbekannt |
+| Zahl der Schulen (INKAR) | alle 53 Kreise in Nordrhein-Westfalen stehen auf 0 |
+| Kinderärzte (INKAR) | laut BBSR teils geschätzt und nicht verbindlich, Landshut verdreifacht sich in einem Jahr |
+| Schwimmbäder (INKAR) | Berlin fällt in einem Jahr von 111 auf 73, Badestellen zählen mit |
+| Erholungsfläche (INKAR) | ostdeutsche Flächenländer außer Sachsen beim Mehrfachen des Westens, vermutlich andere Zuordnung |
+| Abgänge ohne Schulabschluss (INKAR) | Hamburg, Münster und Aschaffenburg 2023 gleich wie 2022, vermutlich fortgeschrieben |
+
 Bekannte Lücken:
+- Wege Stand 2023, Mieten Stand 2024. Hanau und Main-Kinzig-Kreis nur gemeinsam
 - Ganztag für Ein- und Zweijährige nur für alle unter drei zusammen
 - Zuordnung von Postleitzahlen zu Kreisen über Einwohner im Zensus-Raster. Postfächer und Großempfänger fehlen
 - Quoten über 100 Prozent bei Drei- bis Fünfjährigen in einigen Städten
@@ -26,7 +41,7 @@ Bekannte Lücken:
 
 ### Aktualisieren
 
-1. Kreisdaten und Grenzen lädt GitHub täglich selbst. Nach einem neuen Jahrgang die amtlichen Vergleichswerte in `tests/rechnen.test.mjs` und die Erwartungen in `e2e/` nachziehen.
+1. Kreisdaten und Grenzen lädt GitHub täglich selbst. Nach einem neuen Jahrgang (auch von INKAR) die amtlichen Vergleichswerte in `tests/rechnen.test.mjs` und die Erwartungen in `e2e/` nachziehen.
 2. Jeden Sommer: neuer Kinderbetreuungsreport und Personal-Kind-Schlüssel in `werte.json`, dazu `stand` in `quellen.json` und `pruefenBis`.
 3. Bei neuen Kreisen (zuletzt Hanau 2026) `orte.json` neu erzeugen. Ein Test meldet fehlende Kreise.
 

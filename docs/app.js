@@ -24,18 +24,24 @@ async function lade(datei) {
   return antwort.json();
 }
 
-let kreise, werte, orte, karte, gewaehlt = null;
+let kreise, werte, orte, karte, familie, gewaehlt = null;
 const alter = () => document.querySelector("input[name=alter]:checked").value;
 const kreis = id => kreise.find(k => k.id === id);
 
 // Eine Zeile mit Balken. Mit wahl wird daraus eine Schaltfläche.
-function balken(name, wert, { eigen = false, wahl = null, hoechstens = 100 } = {}) {
+function balken(name, wert, { eigen = false, wahl = null, hoechstens = 100, text = ganz(wert), marke = null } = {}) {
   const punkt = element("li", "", eigen ? "eigen" : "");
   const zeile = wahl ? Object.assign(element("button"), { type: "button" }) : element("div");
   const spur = element("span", "", "spur"), fuellung = element("span");
   fuellung.style.width = `${Math.min(wert / hoechstens, 1) * 100}%`;
   spur.append(fuellung);
-  zeile.append(element("span", name, "name"), element("strong", ganz(wert)), spur);
+  if (marke !== null) {
+    const strich = element("i");
+    strich.style.left = `${marke / hoechstens * 100}%`;
+    spur.append(strich);
+    zeile.classList.add("mit-marke");
+  }
+  zeile.append(element("span", name, "name"), element("strong", text), spur);
   if (wahl) zeile.addEventListener("click", () => { waehle(wahl); $("gebiet").scrollIntoView({ block: "center" }); });
   punkt.append(zeile);
   return punkt;
@@ -82,8 +88,32 @@ function zeige() {
   $("nachbarliste").replaceChildren(...[...nachbarn, k].filter(Boolean).sort((a, b) => b[feld][1] - a[feld][1])
     .map(x => balken(x.name, x[feld][1], x === k ? { eigen: true } : { wahl: x.id })));
 
+  zeigeAlltag(k, land);
   zeigeLand(land, feld, quote(imLand, feld));
   faerbe(feld);
+}
+
+// Wege und Miete. Hängen nicht vom Alter des Kindes ab.
+const WEGE = { grundschule: "Grundschule", supermarkt: "Supermarkt", hausarzt: "Hausarztpraxis", apotheke: "Apotheke" };
+function zeigeAlltag(k, land) {
+  const satz = id => familie.find(x => x.id === id), hier = satz(k?.id ?? "de"), de = satz("de"), jahre = satz("jahre");
+  $("alltag").textContent = `Alltag: ${k?.name ?? "Deutschland"}`;
+  $("wege").replaceChildren(...Object.entries(WEGE).map(([feld, name]) => {
+    const zeile = balken(name, hier[feld], { eigen: true, marke: k ? de[feld] : null });
+    if (k) zeile.querySelector(".name").append(element("small", ` Deutschland ${ganz(de[feld])}`));
+    return zeile;
+  }));
+  $("wege").nextElementSibling.firstChild.textContent = k ? "Der Strich zeigt den Wert für Deutschland. Stand " : "Stand ";
+  $("wege-stand").textContent = [...new Set(Object.keys(WEGE).map(f => jahre[f]))].sort().join(" und ");
+  const hoechstens = Math.max(...familie.filter(x => x.id !== "jahre").map(x => x.miete));
+  const zeile = (name, wert, eigen) => balken(name, wert, { eigen, hoechstens, text: `${Math.round(wert)} €` });
+  $("miete").replaceChildren(...[
+    k && zeile(k.name, hier.miete, true),
+    k && k.name !== LAENDER[land] && zeile(LAENDER[land], satz(land).miete),
+    zeile("Deutschland", de.miete, !k),
+  ].filter(Boolean));
+  $("miete-stand").textContent = standText(jahre.miete);
+  $("gemeinsam").hidden = !hier.gemeinsam;
 }
 
 function zeigeLand(land, feld, betreut) {
@@ -191,8 +221,8 @@ function schlageVor() {
 
 $("form").addEventListener("submit", e => e.preventDefault());
 try {
-  const [quellen, w, k, o, m] = await Promise.all(["quellen.json", "werte.json", "kreise.json", "orte.json", "karte.json"].map(lade));
-  [werte, kreise, orte, karte] = [w, k, o, m];
+  const [quellen, w, k, o, m, f] = await Promise.all(["quellen.json", "werte.json", "kreise.json", "orte.json", "karte.json", "familie.json"].map(lade));
+  [werte, kreise, orte, karte, familie] = [w, k, o, m, f];
   $("quellen").replaceChildren(...quellen.map(q => {
     const punkt = element("li");
     punkt.append(Object.assign(element("a", q.name), { href: q.url, rel: "noopener" }), ` Stand ${standText(q.stand)}. Lizenz: `,
