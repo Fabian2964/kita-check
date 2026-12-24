@@ -1,0 +1,3356 @@
+[
+ {
+  "id": "01",
+  "grundschule": 65.2,
+  "supermarkt": 70.6,
+  "hausarzt": 68.3,
+  "apotheke": 58.3,
+  "miete": 10
+ },
+ {
+  "id": "01001",
+  "grundschule": 89.8,
+  "supermarkt": 95.8,
+  "hausarzt": 90.6,
+  "apotheke": 85.5,
+  "miete": 9
+ },
+ {
+  "id": "01002",
+  "grundschule": 90.7,
+  "supermarkt": 93.9,
+  "hausarzt": 96.7,
+  "apotheke": 90.5,
+  "miete": 10
+ },
+ {
+  "id": "01003",
+  "grundschule": 90.8,
+  "supermarkt": 88.7,
+  "hausarzt": 90.8,
+  "apotheke": 74.8,
+  "miete": 11
+ },
+ {
+  "id": "01004",
+  "grundschule": 81.6,
+  "supermarkt": 89.1,
+  "hausarzt": 71.3,
+  "apotheke": 79.1,
+  "miete": 9
+ },
+ {
+  "id": "01051",
+  "grundschule": 51.5,
+  "supermarkt": 55.3,
+  "hausarzt": 51.7,
+  "apotheke": 43.5,
+  "miete": 8
+ },
+ {
+  "id": "01053",
+  "grundschule": 51.8,
+  "supermarkt": 63.8,
+  "hausarzt": 58.5,
+  "apotheke": 46,
+  "miete": 10
+ },
+ {
+  "id": "01054",
+  "grundschule": 51.3,
+  "supermarkt": 61.6,
+  "hausarzt": 56.6,
+  "apotheke": 41.3,
+  "miete": 9
+ },
+ {
+  "id": "01055",
+  "grundschule": 53.3,
+  "supermarkt": 63.8,
+  "hausarzt": 66.2,
+  "apotheke": 49.8,
+  "miete": 11
+ },
+ {
+  "id": "01056",
+  "grundschule": 76.3,
+  "supermarkt": 81.3,
+  "hausarzt": 77.6,
+  "apotheke": 66.2,
+  "miete": 11
+ },
+ {
+  "id": "01057",
+  "grundschule": 53.7,
+  "supermarkt": 58.5,
+  "hausarzt": 57,
+  "apotheke": 48.5,
+  "miete": 10
+ },
+ {
+  "id": "01058",
+  "grundschule": 53,
+  "supermarkt": 59.4,
+  "hausarzt": 60,
+  "apotheke": 48.1,
+  "miete": 10
+ },
+ {
+  "id": "01059",
+  "grundschule": 48,
+  "supermarkt": 50.9,
+  "hausarzt": 43,
+  "apotheke": 40,
+  "miete": 9
+ },
+ {
+  "id": "01060",
+  "grundschule": 65.4,
+  "supermarkt": 69.3,
+  "hausarzt": 66.2,
+  "apotheke": 60.1,
+  "miete": 11
+ },
+ {
+  "id": "01061",
+  "grundschule": 58,
+  "supermarkt": 64.1,
+  "hausarzt": 61.2,
+  "apotheke": 50.1,
+  "miete": 8
+ },
+ {
+  "id": "01062",
+  "grundschule": 62.1,
+  "supermarkt": 66.4,
+  "hausarzt": 66.5,
+  "apotheke": 53.4,
+  "miete": 12
+ },
+ {
+  "id": "02",
+  "grundschule": 94.2,
+  "supermarkt": 94.7,
+  "hausarzt": 95.6,
+  "apotheke": 89.2,
+  "miete": 14
+ },
+ {
+  "id": "02000",
+  "grundschule": 94.2,
+  "supermarkt": 94.7,
+  "hausarzt": 95.6,
+  "apotheke": 89.2,
+  "miete": 14
+ },
+ {
+  "id": "03",
+  "grundschule": 64.2,
+  "supermarkt": 68.7,
+  "hausarzt": 66.7,
+  "apotheke": 57.8,
+  "miete": 9
+ },
+ {
+  "id": "03101",
+  "grundschule": 85.2,
+  "supermarkt": 94.9,
+  "hausarzt": 89.2,
+  "apotheke": 87.6,
+  "miete": 9
+ },
+ {
+  "id": "03102",
+  "grundschule": 77.8,
+  "supermarkt": 84.6,
+  "hausarzt": 84.6,
+  "apotheke": 79.6,
+  "miete": 6
+ },
+ {
+  "id": "03103",
+  "grundschule": 78.9,
+  "supermarkt": 91.4,
+  "hausarzt": 83,
+  "apotheke": 73.8,
+  "miete": 8
+ },
+ {
+  "id": "03151",
+  "grundschule": 52,
+  "supermarkt": 58.7,
+  "hausarzt": 56.8,
+  "apotheke": 43.2,
+  "miete": 9
+ },
+ {
+  "id": "03153",
+  "grundschule": 62.8,
+  "supermarkt": 73.9,
+  "hausarzt": 75.8,
+  "apotheke": 61.4,
+  "miete": 7
+ },
+ {
+  "id": "03154",
+  "grundschule": 48.5,
+  "supermarkt": 60.2,
+  "hausarzt": 58.8,
+  "apotheke": 49.3,
+  "miete": 7
+ },
+ {
+  "id": "03155",
+  "grundschule": 48.5,
+  "supermarkt": 51,
+  "hausarzt": 57,
+  "apotheke": 47.2,
+  "miete": 7
+ },
+ {
+  "id": "03157",
+  "grundschule": 63.4,
+  "supermarkt": 62.1,
+  "hausarzt": 65.7,
+  "apotheke": 48.9,
+  "miete": 8
+ },
+ {
+  "id": "03158",
+  "grundschule": 56.3,
+  "supermarkt": 58.1,
+  "hausarzt": 58.2,
+  "apotheke": 51.7,
+  "miete": 8
+ },
+ {
+  "id": "03159",
+  "grundschule": 73.4,
+  "supermarkt": 71.4,
+  "hausarzt": 74.8,
+  "apotheke": 63.5,
+  "miete": 10
+ },
+ {
+  "id": "03241",
+  "grundschule": 81.3,
+  "supermarkt": 86.9,
+  "hausarzt": 85.9,
+  "apotheke": 79.5,
+  "miete": 10
+ },
+ {
+  "id": "03251",
+  "grundschule": 47.3,
+  "supermarkt": 57.8,
+  "hausarzt": 53,
+  "apotheke": 45.5,
+  "miete": 8
+ },
+ {
+  "id": "03252",
+  "grundschule": 66.5,
+  "supermarkt": 68.1,
+  "hausarzt": 65.1,
+  "apotheke": 60.1,
+  "miete": 7
+ },
+ {
+  "id": "03254",
+  "grundschule": 64.6,
+  "supermarkt": 67.2,
+  "hausarzt": 69.2,
+  "apotheke": 59,
+  "miete": 8
+ },
+ {
+  "id": "03255",
+  "grundschule": 54.8,
+  "supermarkt": 60.8,
+  "hausarzt": 60.8,
+  "apotheke": 50.8,
+  "miete": 6
+ },
+ {
+  "id": "03256",
+  "grundschule": 43.7,
+  "supermarkt": 54.3,
+  "hausarzt": 53.7,
+  "apotheke": 40.4,
+  "miete": 8
+ },
+ {
+  "id": "03257",
+  "grundschule": 45.5,
+  "supermarkt": 61.5,
+  "hausarzt": 57.2,
+  "apotheke": 46.2,
+  "miete": 8
+ },
+ {
+  "id": "03351",
+  "grundschule": 60.3,
+  "supermarkt": 71.1,
+  "hausarzt": 68.4,
+  "apotheke": 53.8,
+  "miete": 8
+ },
+ {
+  "id": "03352",
+  "grundschule": 55.4,
+  "supermarkt": 56.9,
+  "hausarzt": 56.9,
+  "apotheke": 44.9,
+  "miete": 9
+ },
+ {
+  "id": "03353",
+  "grundschule": 56.5,
+  "supermarkt": 59.3,
+  "hausarzt": 55.3,
+  "apotheke": 43,
+  "miete": 11
+ },
+ {
+  "id": "03354",
+  "grundschule": 30.6,
+  "supermarkt": 40.4,
+  "hausarzt": 41.3,
+  "apotheke": 23,
+  "miete": 6
+ },
+ {
+  "id": "03355",
+  "grundschule": 58.9,
+  "supermarkt": 65.3,
+  "hausarzt": 68.2,
+  "apotheke": 52.1,
+  "miete": 10
+ },
+ {
+  "id": "03356",
+  "grundschule": 60.8,
+  "supermarkt": 54.1,
+  "hausarzt": 58.5,
+  "apotheke": 37.7,
+  "miete": 10
+ },
+ {
+  "id": "03357",
+  "grundschule": 42.1,
+  "supermarkt": 51.1,
+  "hausarzt": 42.3,
+  "apotheke": 34.2,
+  "miete": 8
+ },
+ {
+  "id": "03358",
+  "grundschule": 53.7,
+  "supermarkt": 62.8,
+  "hausarzt": 53.4,
+  "apotheke": 46.1,
+  "miete": 8
+ },
+ {
+  "id": "03359",
+  "grundschule": 62,
+  "supermarkt": 66.8,
+  "hausarzt": 65.5,
+  "apotheke": 56.6,
+  "miete": 10
+ },
+ {
+  "id": "03360",
+  "grundschule": 50.3,
+  "supermarkt": 54.2,
+  "hausarzt": 54.7,
+  "apotheke": 47.1,
+  "miete": 8
+ },
+ {
+  "id": "03361",
+  "grundschule": 54,
+  "supermarkt": 60,
+  "hausarzt": 55.8,
+  "apotheke": 46.3,
+  "miete": 9
+ },
+ {
+  "id": "03401",
+  "grundschule": 84.1,
+  "supermarkt": 94.5,
+  "hausarzt": 84.4,
+  "apotheke": 82.1,
+  "miete": 8
+ },
+ {
+  "id": "03402",
+  "grundschule": 85.9,
+  "supermarkt": 82.7,
+  "hausarzt": 70.2,
+  "apotheke": 61.4,
+  "miete": 8
+ },
+ {
+  "id": "03403",
+  "grundschule": 91.5,
+  "supermarkt": 92.8,
+  "hausarzt": 89.7,
+  "apotheke": 82.9,
+  "miete": 10
+ },
+ {
+  "id": "03404",
+  "grundschule": 83.7,
+  "supermarkt": 90.7,
+  "hausarzt": 93.8,
+  "apotheke": 89.3,
+  "miete": 10
+ },
+ {
+  "id": "03405",
+  "grundschule": 77.3,
+  "supermarkt": 89.8,
+  "hausarzt": 89.8,
+  "apotheke": 81.8,
+  "miete": 7
+ },
+ {
+  "id": "03451",
+  "grundschule": 50.4,
+  "supermarkt": 55.9,
+  "hausarzt": 54.2,
+  "apotheke": 48.1,
+  "miete": 10
+ },
+ {
+  "id": "03452",
+  "grundschule": 49,
+  "supermarkt": 53.6,
+  "hausarzt": 49.8,
+  "apotheke": 42,
+  "miete": 8
+ },
+ {
+  "id": "03453",
+  "grundschule": 58.3,
+  "supermarkt": 58.2,
+  "hausarzt": 51.3,
+  "apotheke": 41,
+  "miete": 8
+ },
+ {
+  "id": "03454",
+  "grundschule": 64.8,
+  "supermarkt": 62.5,
+  "hausarzt": 56.2,
+  "apotheke": 47.5,
+  "miete": 8
+ },
+ {
+  "id": "03455",
+  "grundschule": 64.4,
+  "supermarkt": 59.7,
+  "hausarzt": 61.6,
+  "apotheke": 51.6,
+  "miete": 8
+ },
+ {
+  "id": "03456",
+  "grundschule": 66.5,
+  "supermarkt": 67.9,
+  "hausarzt": 65.5,
+  "apotheke": 63.3,
+  "miete": 9
+ },
+ {
+  "id": "03457",
+  "grundschule": 55.7,
+  "supermarkt": 54.8,
+  "hausarzt": 55.9,
+  "apotheke": 45.2,
+  "miete": 8
+ },
+ {
+  "id": "03458",
+  "grundschule": 51.5,
+  "supermarkt": 57.8,
+  "hausarzt": 55,
+  "apotheke": 48.1,
+  "miete": 9
+ },
+ {
+  "id": "03459",
+  "grundschule": 59.5,
+  "supermarkt": 63.2,
+  "hausarzt": 61.4,
+  "apotheke": 53.5,
+  "miete": 8
+ },
+ {
+  "id": "03460",
+  "grundschule": 65.1,
+  "supermarkt": 64,
+  "hausarzt": 55.1,
+  "apotheke": 50.6,
+  "miete": 9
+ },
+ {
+  "id": "03461",
+  "grundschule": 65.8,
+  "supermarkt": 60.8,
+  "hausarzt": 56.4,
+  "apotheke": 46.1,
+  "miete": 7
+ },
+ {
+  "id": "03462",
+  "grundschule": 37.3,
+  "supermarkt": 46.7,
+  "hausarzt": 40.8,
+  "apotheke": 34.9,
+  "miete": 8
+ },
+ {
+  "id": "04",
+  "grundschule": 93.7,
+  "supermarkt": 95.2,
+  "hausarzt": 94.1,
+  "apotheke": 90.1,
+  "miete": 10
+ },
+ {
+  "id": "04011",
+  "grundschule": 93.8,
+  "supermarkt": 95.8,
+  "hausarzt": 94,
+  "apotheke": 90.4,
+  "miete": 11
+ },
+ {
+  "id": "04012",
+  "grundschule": 93.2,
+  "supermarkt": 92.7,
+  "hausarzt": 94.8,
+  "apotheke": 88.6,
+  "miete": 7
+ },
+ {
+  "id": "05",
+  "grundschule": 81,
+  "supermarkt": 82.6,
+  "hausarzt": 80.9,
+  "apotheke": 73.7,
+  "miete": 9
+ },
+ {
+  "id": "05111",
+  "grundschule": 94,
+  "supermarkt": 96.6,
+  "hausarzt": 94.3,
+  "apotheke": 93.6,
+  "miete": 13
+ },
+ {
+  "id": "05112",
+  "grundschule": 94.7,
+  "supermarkt": 94.5,
+  "hausarzt": 93.1,
+  "apotheke": 85.6,
+  "miete": 8
+ },
+ {
+  "id": "05113",
+  "grundschule": 94.5,
+  "supermarkt": 94.8,
+  "hausarzt": 95.5,
+  "apotheke": 91.4,
+  "miete": 9
+ },
+ {
+  "id": "05114",
+  "grundschule": 90.4,
+  "supermarkt": 90.2,
+  "hausarzt": 93.2,
+  "apotheke": 84.2,
+  "miete": 9
+ },
+ {
+  "id": "05116",
+  "grundschule": 88.7,
+  "supermarkt": 86.9,
+  "hausarzt": 85.8,
+  "apotheke": 82.3,
+  "miete": 9
+ },
+ {
+  "id": "05117",
+  "grundschule": 91.7,
+  "supermarkt": 92.1,
+  "hausarzt": 89.6,
+  "apotheke": 89.8,
+  "miete": 8
+ },
+ {
+  "id": "05119",
+  "grundschule": 95.4,
+  "supermarkt": 95.7,
+  "hausarzt": 89.9,
+  "apotheke": 87.8,
+  "miete": 8
+ },
+ {
+  "id": "05120",
+  "grundschule": 91.5,
+  "supermarkt": 83.7,
+  "hausarzt": 88.7,
+  "apotheke": 75,
+  "miete": 7
+ },
+ {
+  "id": "05122",
+  "grundschule": 85.9,
+  "supermarkt": 88.5,
+  "hausarzt": 87.4,
+  "apotheke": 78.5,
+  "miete": 8
+ },
+ {
+  "id": "05124",
+  "grundschule": 91.4,
+  "supermarkt": 88.3,
+  "hausarzt": 90.9,
+  "apotheke": 80.3,
+  "miete": 8
+ },
+ {
+  "id": "05154",
+  "grundschule": 69.3,
+  "supermarkt": 69.7,
+  "hausarzt": 69.4,
+  "apotheke": 57.7,
+  "miete": 8
+ },
+ {
+  "id": "05158",
+  "grundschule": 90,
+  "supermarkt": 90.2,
+  "hausarzt": 90.4,
+  "apotheke": 81.2,
+  "miete": 10
+ },
+ {
+  "id": "05162",
+  "grundschule": 86.2,
+  "supermarkt": 83.6,
+  "hausarzt": 85.1,
+  "apotheke": 79.1,
+  "miete": 10
+ },
+ {
+  "id": "05166",
+  "grundschule": 73.5,
+  "supermarkt": 79.5,
+  "hausarzt": 73.2,
+  "apotheke": 70.2,
+  "miete": 9
+ },
+ {
+  "id": "05170",
+  "grundschule": 77.3,
+  "supermarkt": 81.9,
+  "hausarzt": 78.1,
+  "apotheke": 71.4,
+  "miete": 8
+ },
+ {
+  "id": "05314",
+  "grundschule": 93.9,
+  "supermarkt": 93.8,
+  "hausarzt": 98,
+  "apotheke": 95.2,
+  "miete": 12
+ },
+ {
+  "id": "05315",
+  "grundschule": 95.8,
+  "supermarkt": 97.1,
+  "hausarzt": 96.8,
+  "apotheke": 91.9,
+  "miete": 14
+ },
+ {
+  "id": "05316",
+  "grundschule": 90.3,
+  "supermarkt": 92.6,
+  "hausarzt": 92.1,
+  "apotheke": 89.4,
+  "miete": 11
+ },
+ {
+  "id": "05334",
+  "grundschule": 85.6,
+  "supermarkt": 85.7,
+  "hausarzt": 86.9,
+  "apotheke": 80.5,
+  "miete": 10
+ },
+ {
+  "id": "05358",
+  "grundschule": 66.7,
+  "supermarkt": 61.4,
+  "hausarzt": 64.8,
+  "apotheke": 52.3,
+  "miete": 8
+ },
+ {
+  "id": "05362",
+  "grundschule": 82.3,
+  "supermarkt": 84.4,
+  "hausarzt": 87,
+  "apotheke": 74.6,
+  "miete": 11
+ },
+ {
+  "id": "05366",
+  "grundschule": 52.8,
+  "supermarkt": 49,
+  "hausarzt": 52,
+  "apotheke": 43.3,
+  "miete": 9
+ },
+ {
+  "id": "05370",
+  "grundschule": 64.5,
+  "supermarkt": 62.6,
+  "hausarzt": 64.2,
+  "apotheke": 53.1,
+  "miete": 8
+ },
+ {
+  "id": "05374",
+  "grundschule": 58,
+  "supermarkt": 60.5,
+  "hausarzt": 58.3,
+  "apotheke": 50.3,
+  "miete": 8
+ },
+ {
+  "id": "05378",
+  "grundschule": 72.9,
+  "supermarkt": 74,
+  "hausarzt": 74.3,
+  "apotheke": 63.6,
+  "miete": 10
+ },
+ {
+  "id": "05382",
+  "grundschule": 73.5,
+  "supermarkt": 72.6,
+  "hausarzt": 74.5,
+  "apotheke": 67.5,
+  "miete": 10
+ },
+ {
+  "id": "05512",
+  "grundschule": 89.5,
+  "supermarkt": 89.5,
+  "hausarzt": 92,
+  "apotheke": 82.5,
+  "miete": 8
+ },
+ {
+  "id": "05513",
+  "grundschule": 94.7,
+  "supermarkt": 97.9,
+  "hausarzt": 96.4,
+  "apotheke": 90.4,
+  "miete": 7
+ },
+ {
+  "id": "05515",
+  "grundschule": 88.8,
+  "supermarkt": 92.6,
+  "hausarzt": 90.8,
+  "apotheke": 90.5,
+  "miete": 13
+ },
+ {
+  "id": "05554",
+  "grundschule": 76,
+  "supermarkt": 81.2,
+  "hausarzt": 71.8,
+  "apotheke": 66.8,
+  "miete": 8
+ },
+ {
+  "id": "05558",
+  "grundschule": 72.7,
+  "supermarkt": 77.6,
+  "hausarzt": 71.4,
+  "apotheke": 60.8,
+  "miete": 9
+ },
+ {
+  "id": "05562",
+  "grundschule": 84.7,
+  "supermarkt": 89.3,
+  "hausarzt": 87.1,
+  "apotheke": 78.5,
+  "miete": 7
+ },
+ {
+  "id": "05566",
+  "grundschule": 71.9,
+  "supermarkt": 78.7,
+  "hausarzt": 69.8,
+  "apotheke": 62.9,
+  "miete": 9
+ },
+ {
+  "id": "05570",
+  "grundschule": 75.1,
+  "supermarkt": 78.5,
+  "hausarzt": 72.1,
+  "apotheke": 64.7,
+  "miete": 8
+ },
+ {
+  "id": "05711",
+  "grundschule": 81.8,
+  "supermarkt": 87.9,
+  "hausarzt": 82.6,
+  "apotheke": 76.3,
+  "miete": 9
+ },
+ {
+  "id": "05754",
+  "grundschule": 71.6,
+  "supermarkt": 74.5,
+  "hausarzt": 62.5,
+  "apotheke": 56.5,
+  "miete": 9
+ },
+ {
+  "id": "05758",
+  "grundschule": 68.7,
+  "supermarkt": 69.7,
+  "hausarzt": 66.8,
+  "apotheke": 60.2,
+  "miete": 8
+ },
+ {
+  "id": "05762",
+  "grundschule": 46.1,
+  "supermarkt": 59.6,
+  "hausarzt": 54.8,
+  "apotheke": 47.2,
+  "miete": 7
+ },
+ {
+  "id": "05766",
+  "grundschule": 62.5,
+  "supermarkt": 65.6,
+  "hausarzt": 63.3,
+  "apotheke": 56.8,
+  "miete": 8
+ },
+ {
+  "id": "05770",
+  "grundschule": 55.7,
+  "supermarkt": 62.6,
+  "hausarzt": 62.9,
+  "apotheke": 53.6,
+  "miete": 9
+ },
+ {
+  "id": "05774",
+  "grundschule": 75.8,
+  "supermarkt": 79.9,
+  "hausarzt": 73.5,
+  "apotheke": 64.6,
+  "miete": 9
+ },
+ {
+  "id": "05911",
+  "grundschule": 91.6,
+  "supermarkt": 93.4,
+  "hausarzt": 93.7,
+  "apotheke": 85.6,
+  "miete": 8
+ },
+ {
+  "id": "05913",
+  "grundschule": 91.1,
+  "supermarkt": 94.3,
+  "hausarzt": 91.2,
+  "apotheke": 85,
+  "miete": 9
+ },
+ {
+  "id": "05914",
+  "grundschule": 90.9,
+  "supermarkt": 88.2,
+  "hausarzt": 88.4,
+  "apotheke": 81.2,
+  "miete": 7
+ },
+ {
+  "id": "05915",
+  "grundschule": 82.2,
+  "supermarkt": 91.8,
+  "hausarzt": 83.1,
+  "apotheke": 76,
+  "miete": 7
+ },
+ {
+  "id": "05916",
+  "grundschule": 95.2,
+  "supermarkt": 96.6,
+  "hausarzt": 92.2,
+  "apotheke": 79.7,
+  "miete": 7
+ },
+ {
+  "id": "05954",
+  "grundschule": 82.1,
+  "supermarkt": 77.9,
+  "hausarzt": 79.7,
+  "apotheke": 71.8,
+  "miete": 8
+ },
+ {
+  "id": "05958",
+  "grundschule": 63.1,
+  "supermarkt": 60,
+  "hausarzt": 57.6,
+  "apotheke": 44.1,
+  "miete": 7
+ },
+ {
+  "id": "05962",
+  "grundschule": 74.4,
+  "supermarkt": 74.8,
+  "hausarzt": 72.1,
+  "apotheke": 59.4,
+  "miete": 7
+ },
+ {
+  "id": "05966",
+  "grundschule": 61.3,
+  "supermarkt": 53.9,
+  "hausarzt": 55.1,
+  "apotheke": 41,
+  "miete": 8
+ },
+ {
+  "id": "05970",
+  "grundschule": 64.5,
+  "supermarkt": 60.9,
+  "hausarzt": 60.3,
+  "apotheke": 49.4,
+  "miete": 8
+ },
+ {
+  "id": "05974",
+  "grundschule": 66.2,
+  "supermarkt": 68.9,
+  "hausarzt": 64.4,
+  "apotheke": 55.3,
+  "miete": 8
+ },
+ {
+  "id": "05978",
+  "grundschule": 77,
+  "supermarkt": 84.4,
+  "hausarzt": 76.8,
+  "apotheke": 74,
+  "miete": 8
+ },
+ {
+  "id": "06",
+  "grundschule": 77,
+  "supermarkt": 77.3,
+  "hausarzt": 78.8,
+  "apotheke": 71.4,
+  "miete": 12
+ },
+ {
+  "id": "06411",
+  "grundschule": 95.7,
+  "supermarkt": 95,
+  "hausarzt": 95.7,
+  "apotheke": 92.1,
+  "miete": 14
+ },
+ {
+  "id": "06412",
+  "grundschule": 98,
+  "supermarkt": 99.3,
+  "hausarzt": 98.5,
+  "apotheke": 98.3,
+  "miete": 16
+ },
+ {
+  "id": "06413",
+  "grundschule": 96.6,
+  "supermarkt": 99.7,
+  "hausarzt": 96.8,
+  "apotheke": 94.1,
+  "miete": 13
+ },
+ {
+  "id": "06414",
+  "grundschule": 93.1,
+  "supermarkt": 93.1,
+  "hausarzt": 94.2,
+  "apotheke": 87,
+  "miete": 12
+ },
+ {
+  "id": "06415",
+  "grundschule": 77.6,
+  "supermarkt": 79.9,
+  "hausarzt": 80.2,
+  "apotheke": 70.8,
+  "miete": 11,
+  "gemeinsam": true
+ },
+ {
+  "id": "06431",
+  "grundschule": 72.9,
+  "supermarkt": 72.1,
+  "hausarzt": 71.5,
+  "apotheke": 67.4,
+  "miete": 11
+ },
+ {
+  "id": "06432",
+  "grundschule": 80.4,
+  "supermarkt": 78.8,
+  "hausarzt": 79.3,
+  "apotheke": 72.7,
+  "miete": 12
+ },
+ {
+  "id": "06433",
+  "grundschule": 88.9,
+  "supermarkt": 90.4,
+  "hausarzt": 92,
+  "apotheke": 86,
+  "miete": 12
+ },
+ {
+  "id": "06434",
+  "grundschule": 83.6,
+  "supermarkt": 83.5,
+  "hausarzt": 87.4,
+  "apotheke": 78.9,
+  "miete": 12
+ },
+ {
+  "id": "06435",
+  "grundschule": 77.6,
+  "supermarkt": 79.9,
+  "hausarzt": 80.2,
+  "apotheke": 70.8,
+  "miete": 11,
+  "gemeinsam": true
+ },
+ {
+  "id": "06436",
+  "grundschule": 91.6,
+  "supermarkt": 85.8,
+  "hausarzt": 96.3,
+  "apotheke": 88.2,
+  "miete": 13
+ },
+ {
+  "id": "06437",
+  "grundschule": 57,
+  "supermarkt": 47.4,
+  "hausarzt": 55.3,
+  "apotheke": 51.5,
+  "miete": 9
+ },
+ {
+  "id": "06438",
+  "grundschule": 88.1,
+  "supermarkt": 92.3,
+  "hausarzt": 93.5,
+  "apotheke": 89.4,
+  "miete": 12
+ },
+ {
+  "id": "06439",
+  "grundschule": 58.5,
+  "supermarkt": 56.1,
+  "hausarzt": 65.9,
+  "apotheke": 55.1,
+  "miete": 10
+ },
+ {
+  "id": "06440",
+  "grundschule": 68.4,
+  "supermarkt": 69.2,
+  "hausarzt": 72,
+  "apotheke": 53.7,
+  "miete": 11
+ },
+ {
+  "id": "06531",
+  "grundschule": 71,
+  "supermarkt": 68.8,
+  "hausarzt": 75.7,
+  "apotheke": 62.4,
+  "miete": 10
+ },
+ {
+  "id": "06532",
+  "grundschule": 64.7,
+  "supermarkt": 61.7,
+  "hausarzt": 66.4,
+  "apotheke": 54.8,
+  "miete": 9
+ },
+ {
+  "id": "06533",
+  "grundschule": 58.9,
+  "supermarkt": 59.1,
+  "hausarzt": 59.7,
+  "apotheke": 48.7,
+  "miete": 9
+ },
+ {
+  "id": "06534",
+  "grundschule": 64.5,
+  "supermarkt": 59.5,
+  "hausarzt": 65.2,
+  "apotheke": 56.1,
+  "miete": 10
+ },
+ {
+  "id": "06535",
+  "grundschule": 38.4,
+  "supermarkt": 48.5,
+  "hausarzt": 44,
+  "apotheke": 38.9,
+  "miete": 8
+ },
+ {
+  "id": "06611",
+  "grundschule": 93.7,
+  "supermarkt": 97.6,
+  "hausarzt": 96.3,
+  "apotheke": 90.8,
+  "miete": 9
+ },
+ {
+  "id": "06631",
+  "grundschule": 67.5,
+  "supermarkt": 60.8,
+  "hausarzt": 57,
+  "apotheke": 51.6,
+  "miete": 10
+ },
+ {
+  "id": "06632",
+  "grundschule": 54.8,
+  "supermarkt": 56.5,
+  "hausarzt": 48.8,
+  "apotheke": 38.8,
+  "miete": 7
+ },
+ {
+  "id": "06633",
+  "grundschule": 65.9,
+  "supermarkt": 72.4,
+  "hausarzt": 73.1,
+  "apotheke": 62.8,
+  "miete": 8
+ },
+ {
+  "id": "06634",
+  "grundschule": 49.9,
+  "supermarkt": 52,
+  "hausarzt": 51.2,
+  "apotheke": 43.3,
+  "miete": 7
+ },
+ {
+  "id": "06635",
+  "grundschule": 52.9,
+  "supermarkt": 55.6,
+  "hausarzt": 56,
+  "apotheke": 43.1,
+  "miete": 7
+ },
+ {
+  "id": "06636",
+  "grundschule": 49.5,
+  "supermarkt": 57.8,
+  "hausarzt": 54.4,
+  "apotheke": 46.8,
+  "miete": 6
+ },
+ {
+  "id": "07",
+  "grundschule": 68.6,
+  "supermarkt": 61,
+  "hausarzt": 67.8,
+  "apotheke": 57,
+  "miete": 10
+ },
+ {
+  "id": "07111",
+  "grundschule": 94.9,
+  "supermarkt": 79,
+  "hausarzt": 96.5,
+  "apotheke": 84.7,
+  "miete": 10
+ },
+ {
+  "id": "07131",
+  "grundschule": 51.3,
+  "supermarkt": 52.3,
+  "hausarzt": 63.5,
+  "apotheke": 46.7,
+  "miete": 9
+ },
+ {
+  "id": "07132",
+  "grundschule": 48.7,
+  "supermarkt": 50.5,
+  "hausarzt": 48.5,
+  "apotheke": 37,
+  "miete": 8
+ },
+ {
+  "id": "07133",
+  "grundschule": 57.8,
+  "supermarkt": 51.1,
+  "hausarzt": 64.4,
+  "apotheke": 45.5,
+  "miete": 9
+ },
+ {
+  "id": "07134",
+  "grundschule": 38.8,
+  "supermarkt": 44.4,
+  "hausarzt": 49.7,
+  "apotheke": 41,
+  "miete": 7
+ },
+ {
+  "id": "07135",
+  "grundschule": 48.2,
+  "supermarkt": 36.5,
+  "hausarzt": 38.6,
+  "apotheke": 32.4,
+  "miete": 7
+ },
+ {
+  "id": "07137",
+  "grundschule": 79.4,
+  "supermarkt": 65.4,
+  "hausarzt": 72.1,
+  "apotheke": 57.4,
+  "miete": 8
+ },
+ {
+  "id": "07138",
+  "grundschule": 65.2,
+  "supermarkt": 56.5,
+  "hausarzt": 66.2,
+  "apotheke": 55.5,
+  "miete": 9
+ },
+ {
+  "id": "07140",
+  "grundschule": 47,
+  "supermarkt": 42.8,
+  "hausarzt": 47,
+  "apotheke": 41.2,
+  "miete": 8
+ },
+ {
+  "id": "07141",
+  "grundschule": 48.1,
+  "supermarkt": 49,
+  "hausarzt": 50.2,
+  "apotheke": 39.5,
+  "miete": 8
+ },
+ {
+  "id": "07143",
+  "grundschule": 48.6,
+  "supermarkt": 40,
+  "hausarzt": 43.8,
+  "apotheke": 34.3,
+  "miete": 8
+ },
+ {
+  "id": "07211",
+  "grundschule": 94.4,
+  "supermarkt": 84.8,
+  "hausarzt": 84.3,
+  "apotheke": 81.9,
+  "miete": 10
+ },
+ {
+  "id": "07231",
+  "grundschule": 56.3,
+  "supermarkt": 43.6,
+  "hausarzt": 46.6,
+  "apotheke": 27.9,
+  "miete": 8
+ },
+ {
+  "id": "07232",
+  "grundschule": 40.1,
+  "supermarkt": 34.4,
+  "hausarzt": 33.4,
+  "apotheke": 30.8,
+  "miete": 9
+ },
+ {
+  "id": "07233",
+  "grundschule": 38.7,
+  "supermarkt": 35.3,
+  "hausarzt": 38.3,
+  "apotheke": 26.9,
+  "miete": 8
+ },
+ {
+  "id": "07235",
+  "grundschule": 57.7,
+  "supermarkt": 35.1,
+  "hausarzt": 48.8,
+  "apotheke": 31.2,
+  "miete": 9
+ },
+ {
+  "id": "07311",
+  "grundschule": 96.9,
+  "supermarkt": 93.2,
+  "hausarzt": 90.5,
+  "apotheke": 92.3,
+  "miete": 11
+ },
+ {
+  "id": "07312",
+  "grundschule": 91.2,
+  "supermarkt": 75.1,
+  "hausarzt": 87.8,
+  "apotheke": 73.5,
+  "miete": 10
+ },
+ {
+  "id": "07313",
+  "grundschule": 89.9,
+  "supermarkt": 84,
+  "hausarzt": 86.1,
+  "apotheke": 69.9,
+  "miete": 11
+ },
+ {
+  "id": "07314",
+  "grundschule": 96.2,
+  "supermarkt": 97.4,
+  "hausarzt": 99.6,
+  "apotheke": 94.3,
+  "miete": 11
+ },
+ {
+  "id": "07315",
+  "grundschule": 93.7,
+  "supermarkt": 98.6,
+  "hausarzt": 98.7,
+  "apotheke": 95.2,
+  "miete": 13
+ },
+ {
+  "id": "07316",
+  "grundschule": 86.4,
+  "supermarkt": 78.7,
+  "hausarzt": 79.2,
+  "apotheke": 67.9,
+  "miete": 10
+ },
+ {
+  "id": "07317",
+  "grundschule": 84.8,
+  "supermarkt": 79.8,
+  "hausarzt": 84.7,
+  "apotheke": 70.2,
+  "miete": 7
+ },
+ {
+  "id": "07318",
+  "grundschule": 90,
+  "supermarkt": 94.8,
+  "hausarzt": 94.2,
+  "apotheke": 92.5,
+  "miete": 11
+ },
+ {
+  "id": "07319",
+  "grundschule": 90,
+  "supermarkt": 81.1,
+  "hausarzt": 90.8,
+  "apotheke": 77.1,
+  "miete": 10
+ },
+ {
+  "id": "07320",
+  "grundschule": 77.6,
+  "supermarkt": 80.1,
+  "hausarzt": 67.2,
+  "apotheke": 64.1,
+  "miete": 7
+ },
+ {
+  "id": "07331",
+  "grundschule": 61.9,
+  "supermarkt": 52.3,
+  "hausarzt": 59.3,
+  "apotheke": 49,
+  "miete": 10
+ },
+ {
+  "id": "07332",
+  "grundschule": 73.3,
+  "supermarkt": 56.7,
+  "hausarzt": 75.2,
+  "apotheke": 56.4,
+  "miete": 10
+ },
+ {
+  "id": "07333",
+  "grundschule": 54.9,
+  "supermarkt": 37.8,
+  "hausarzt": 49.5,
+  "apotheke": 33.3,
+  "miete": 9
+ },
+ {
+  "id": "07334",
+  "grundschule": 83.3,
+  "supermarkt": 72.3,
+  "hausarzt": 83.4,
+  "apotheke": 73.4,
+  "miete": 10
+ },
+ {
+  "id": "07335",
+  "grundschule": 64.3,
+  "supermarkt": 51.2,
+  "hausarzt": 53.9,
+  "apotheke": 53.8,
+  "miete": 9
+ },
+ {
+  "id": "07336",
+  "grundschule": 40.1,
+  "supermarkt": 37,
+  "hausarzt": 43.2,
+  "apotheke": 35.3,
+  "miete": 8
+ },
+ {
+  "id": "07337",
+  "grundschule": 59.8,
+  "supermarkt": 44.7,
+  "hausarzt": 64.3,
+  "apotheke": 47.8,
+  "miete": 9
+ },
+ {
+  "id": "07338",
+  "grundschule": 86,
+  "supermarkt": 78,
+  "hausarzt": 87.1,
+  "apotheke": 79.3,
+  "miete": 11
+ },
+ {
+  "id": "07339",
+  "grundschule": 76.6,
+  "supermarkt": 68,
+  "hausarzt": 76.5,
+  "apotheke": 64.1,
+  "miete": 10
+ },
+ {
+  "id": "07340",
+  "grundschule": 49,
+  "supermarkt": 39.6,
+  "hausarzt": 52.9,
+  "apotheke": 38.7,
+  "miete": 7
+ },
+ {
+  "id": "08",
+  "grundschule": 83.5,
+  "supermarkt": 76.6,
+  "hausarzt": 79.3,
+  "apotheke": 68.8,
+  "miete": 12
+ },
+ {
+  "id": "08111",
+  "grundschule": 96.3,
+  "supermarkt": 93.3,
+  "hausarzt": 96.6,
+  "apotheke": 86.4,
+  "miete": 15
+ },
+ {
+  "id": "08115",
+  "grundschule": 89.8,
+  "supermarkt": 88.9,
+  "hausarzt": 88,
+  "apotheke": 79.3,
+  "miete": 13
+ },
+ {
+  "id": "08116",
+  "grundschule": 92.8,
+  "supermarkt": 86.3,
+  "hausarzt": 90.1,
+  "apotheke": 81,
+  "miete": 13
+ },
+ {
+  "id": "08117",
+  "grundschule": 88.8,
+  "supermarkt": 78,
+  "hausarzt": 78.6,
+  "apotheke": 71.6,
+  "miete": 10
+ },
+ {
+  "id": "08118",
+  "grundschule": 90.4,
+  "supermarkt": 90.7,
+  "hausarzt": 86.6,
+  "apotheke": 80.9,
+  "miete": 13
+ },
+ {
+  "id": "08119",
+  "grundschule": 86.6,
+  "supermarkt": 78.9,
+  "hausarzt": 83.8,
+  "apotheke": 73.2,
+  "miete": 13
+ },
+ {
+  "id": "08121",
+  "grundschule": 93.4,
+  "supermarkt": 93.5,
+  "hausarzt": 98.1,
+  "apotheke": 89.8,
+  "miete": 12
+ },
+ {
+  "id": "08125",
+  "grundschule": 83.2,
+  "supermarkt": 68.5,
+  "hausarzt": 72.9,
+  "apotheke": 60.6,
+  "miete": 11
+ },
+ {
+  "id": "08126",
+  "grundschule": 54.8,
+  "supermarkt": 55.9,
+  "hausarzt": 51.5,
+  "apotheke": 34.8,
+  "miete": 10
+ },
+ {
+  "id": "08127",
+  "grundschule": 64,
+  "supermarkt": 57.2,
+  "hausarzt": 57.4,
+  "apotheke": 45,
+  "miete": 10
+ },
+ {
+  "id": "08128",
+  "grundschule": 62.5,
+  "supermarkt": 55.9,
+  "hausarzt": 58,
+  "apotheke": 49.9,
+  "miete": 9
+ },
+ {
+  "id": "08135",
+  "grundschule": 83.9,
+  "supermarkt": 81.1,
+  "hausarzt": 76.5,
+  "apotheke": 64.3,
+  "miete": 10
+ },
+ {
+  "id": "08136",
+  "grundschule": 79.5,
+  "supermarkt": 68.5,
+  "hausarzt": 66,
+  "apotheke": 52.2,
+  "miete": 10
+ },
+ {
+  "id": "08211",
+  "grundschule": 84.7,
+  "supermarkt": 80.7,
+  "hausarzt": 92.2,
+  "apotheke": 79.9,
+  "miete": 11
+ },
+ {
+  "id": "08212",
+  "grundschule": 95.1,
+  "supermarkt": 95.6,
+  "hausarzt": 99,
+  "apotheke": 92.2,
+  "miete": 12
+ },
+ {
+  "id": "08215",
+  "grundschule": 89,
+  "supermarkt": 75.6,
+  "hausarzt": 86.9,
+  "apotheke": 75.8,
+  "miete": 11
+ },
+ {
+  "id": "08216",
+  "grundschule": 87.9,
+  "supermarkt": 79.5,
+  "hausarzt": 80.6,
+  "apotheke": 69.5,
+  "miete": 10
+ },
+ {
+  "id": "08221",
+  "grundschule": 94.1,
+  "supermarkt": 94.9,
+  "hausarzt": 96,
+  "apotheke": 93.5,
+  "miete": 14
+ },
+ {
+  "id": "08222",
+  "grundschule": 94.6,
+  "supermarkt": 96.8,
+  "hausarzt": 98.1,
+  "apotheke": 94.5,
+  "miete": 12
+ },
+ {
+  "id": "08225",
+  "grundschule": 64.9,
+  "supermarkt": 57.9,
+  "hausarzt": 65,
+  "apotheke": 51.2,
+  "miete": 9
+ },
+ {
+  "id": "08226",
+  "grundschule": 88.5,
+  "supermarkt": 84,
+  "hausarzt": 88.2,
+  "apotheke": 81.9,
+  "miete": 11
+ },
+ {
+  "id": "08231",
+  "grundschule": 93.9,
+  "supermarkt": 93.4,
+  "hausarzt": 93.1,
+  "apotheke": 88.5,
+  "miete": 10
+ },
+ {
+  "id": "08235",
+  "grundschule": 71.8,
+  "supermarkt": 57.7,
+  "hausarzt": 57.7,
+  "apotheke": 42,
+  "miete": 10
+ },
+ {
+  "id": "08236",
+  "grundschule": 82.2,
+  "supermarkt": 68.4,
+  "hausarzt": 75.1,
+  "apotheke": 58.8,
+  "miete": 10
+ },
+ {
+  "id": "08237",
+  "grundschule": 67.8,
+  "supermarkt": 49.9,
+  "hausarzt": 57.9,
+  "apotheke": 44.1,
+  "miete": 9
+ },
+ {
+  "id": "08311",
+  "grundschule": 97.2,
+  "supermarkt": 95.4,
+  "hausarzt": 97.7,
+  "apotheke": 96.9,
+  "miete": 14
+ },
+ {
+  "id": "08315",
+  "grundschule": 76.8,
+  "supermarkt": 64.3,
+  "hausarzt": 74.7,
+  "apotheke": 56.8,
+  "miete": 11
+ },
+ {
+  "id": "08316",
+  "grundschule": 80.2,
+  "supermarkt": 72.7,
+  "hausarzt": 77.1,
+  "apotheke": 67.3,
+  "miete": 11
+ },
+ {
+  "id": "08317",
+  "grundschule": 82.1,
+  "supermarkt": 68.1,
+  "hausarzt": 71.5,
+  "apotheke": 55.5,
+  "miete": 11
+ },
+ {
+  "id": "08325",
+  "grundschule": 70.5,
+  "supermarkt": 58,
+  "hausarzt": 62.9,
+  "apotheke": 47.5,
+  "miete": 9
+ },
+ {
+  "id": "08326",
+  "grundschule": 80.8,
+  "supermarkt": 72.7,
+  "hausarzt": 74.9,
+  "apotheke": 62,
+  "miete": 9
+ },
+ {
+  "id": "08327",
+  "grundschule": 76.2,
+  "supermarkt": 68.8,
+  "hausarzt": 67.9,
+  "apotheke": 55.4,
+  "miete": 10
+ },
+ {
+  "id": "08335",
+  "grundschule": 81.8,
+  "supermarkt": 77.2,
+  "hausarzt": 76.8,
+  "apotheke": 64.3,
+  "miete": 12
+ },
+ {
+  "id": "08336",
+  "grundschule": 82,
+  "supermarkt": 72.1,
+  "hausarzt": 72.6,
+  "apotheke": 67.1,
+  "miete": 12
+ },
+ {
+  "id": "08337",
+  "grundschule": 71,
+  "supermarkt": 62.3,
+  "hausarzt": 55.1,
+  "apotheke": 46.3,
+  "miete": 10
+ },
+ {
+  "id": "08415",
+  "grundschule": 81.9,
+  "supermarkt": 78.2,
+  "hausarzt": 78.5,
+  "apotheke": 70.9,
+  "miete": 12
+ },
+ {
+  "id": "08416",
+  "grundschule": 88.6,
+  "supermarkt": 76.6,
+  "hausarzt": 85.2,
+  "apotheke": 69.5,
+  "miete": 12
+ },
+ {
+  "id": "08417",
+  "grundschule": 72.3,
+  "supermarkt": 60.2,
+  "hausarzt": 68.5,
+  "apotheke": 50.9,
+  "miete": 9
+ },
+ {
+  "id": "08421",
+  "grundschule": 93.6,
+  "supermarkt": 84.3,
+  "hausarzt": 89.4,
+  "apotheke": 82.6,
+  "miete": 12
+ },
+ {
+  "id": "08425",
+  "grundschule": 76.6,
+  "supermarkt": 54.2,
+  "hausarzt": 64.3,
+  "apotheke": 47.1,
+  "miete": 10
+ },
+ {
+  "id": "08426",
+  "grundschule": 68.2,
+  "supermarkt": 53.2,
+  "hausarzt": 59.3,
+  "apotheke": 42.2,
+  "miete": 10
+ },
+ {
+  "id": "08435",
+  "grundschule": 69.5,
+  "supermarkt": 75.5,
+  "hausarzt": 74.4,
+  "apotheke": 58.3,
+  "miete": 12
+ },
+ {
+  "id": "08436",
+  "grundschule": 68.4,
+  "supermarkt": 64.5,
+  "hausarzt": 63.6,
+  "apotheke": 55.2,
+  "miete": 11
+ },
+ {
+  "id": "08437",
+  "grundschule": 58.8,
+  "supermarkt": 50,
+  "hausarzt": 54.4,
+  "apotheke": 48.3,
+  "miete": 9
+ },
+ {
+  "id": "09",
+  "grundschule": 65.1,
+  "supermarkt": 70.3,
+  "hausarzt": 71.7,
+  "apotheke": 61.6,
+  "miete": 14
+ },
+ {
+  "id": "09161",
+  "grundschule": 83.2,
+  "supermarkt": 89.4,
+  "hausarzt": 88.2,
+  "apotheke": 81.2,
+  "miete": 13
+ },
+ {
+  "id": "09162",
+  "grundschule": 94.7,
+  "supermarkt": 98.1,
+  "hausarzt": 98.6,
+  "apotheke": 95.8,
+  "miete": 21
+ },
+ {
+  "id": "09163",
+  "grundschule": 90.4,
+  "supermarkt": 95.6,
+  "hausarzt": 93.3,
+  "apotheke": 90.1,
+  "miete": 13
+ },
+ {
+  "id": "09171",
+  "grundschule": 62.9,
+  "supermarkt": 73.4,
+  "hausarzt": 73.6,
+  "apotheke": 57.3,
+  "miete": 10
+ },
+ {
+  "id": "09172",
+  "grundschule": 50.5,
+  "supermarkt": 65.8,
+  "hausarzt": 69.7,
+  "apotheke": 55.2,
+  "miete": 12
+ },
+ {
+  "id": "09173",
+  "grundschule": 55.6,
+  "supermarkt": 69.7,
+  "hausarzt": 76.3,
+  "apotheke": 56.9,
+  "miete": 14
+ },
+ {
+  "id": "09174",
+  "grundschule": 59,
+  "supermarkt": 66.3,
+  "hausarzt": 66.8,
+  "apotheke": 59.4,
+  "miete": 15
+ },
+ {
+  "id": "09175",
+  "grundschule": 69.1,
+  "supermarkt": 81.5,
+  "hausarzt": 79,
+  "apotheke": 66.2,
+  "miete": 15
+ },
+ {
+  "id": "09176",
+  "grundschule": 50.8,
+  "supermarkt": 47.8,
+  "hausarzt": 52.2,
+  "apotheke": 36.5,
+  "miete": 11
+ },
+ {
+  "id": "09177",
+  "grundschule": 56.5,
+  "supermarkt": 51.6,
+  "hausarzt": 53.9,
+  "apotheke": 44.7,
+  "miete": 13
+ },
+ {
+  "id": "09178",
+  "grundschule": 65.6,
+  "supermarkt": 69.7,
+  "hausarzt": 68.6,
+  "apotheke": 59.7,
+  "miete": 14
+ },
+ {
+  "id": "09179",
+  "grundschule": 77.8,
+  "supermarkt": 81.7,
+  "hausarzt": 85.3,
+  "apotheke": 74.6,
+  "miete": 16
+ },
+ {
+  "id": "09180",
+  "grundschule": 75.6,
+  "supermarkt": 82.6,
+  "hausarzt": 80.5,
+  "apotheke": 63.4,
+  "miete": 13
+ },
+ {
+  "id": "09181",
+  "grundschule": 55.8,
+  "supermarkt": 64.5,
+  "hausarzt": 69,
+  "apotheke": 47.7,
+  "miete": 12
+ },
+ {
+  "id": "09182",
+  "grundschule": 51.3,
+  "supermarkt": 66.9,
+  "hausarzt": 66.9,
+  "apotheke": 51.2,
+  "miete": 16
+ },
+ {
+  "id": "09183",
+  "grundschule": 50.3,
+  "supermarkt": 64,
+  "hausarzt": 60.5,
+  "apotheke": 52,
+  "miete": 10
+ },
+ {
+  "id": "09184",
+  "grundschule": 80.2,
+  "supermarkt": 90.1,
+  "hausarzt": 90.8,
+  "apotheke": 81.3,
+  "miete": 18
+ },
+ {
+  "id": "09185",
+  "grundschule": 45.3,
+  "supermarkt": 54.1,
+  "hausarzt": 46.5,
+  "apotheke": 36.5,
+  "miete": 11
+ },
+ {
+  "id": "09186",
+  "grundschule": 52.8,
+  "supermarkt": 61.4,
+  "hausarzt": 59.8,
+  "apotheke": 49.2,
+  "miete": 11
+ },
+ {
+  "id": "09187",
+  "grundschule": 52.6,
+  "supermarkt": 62.8,
+  "hausarzt": 65.5,
+  "apotheke": 45.6,
+  "miete": 13
+ },
+ {
+  "id": "09188",
+  "grundschule": 63.9,
+  "supermarkt": 76.7,
+  "hausarzt": 79.5,
+  "apotheke": 64.5,
+  "miete": 16
+ },
+ {
+  "id": "09189",
+  "grundschule": 46.8,
+  "supermarkt": 65.3,
+  "hausarzt": 56.8,
+  "apotheke": 48.5,
+  "miete": 11
+ },
+ {
+  "id": "09190",
+  "grundschule": 64.2,
+  "supermarkt": 69.9,
+  "hausarzt": 71.5,
+  "apotheke": 47.2,
+  "miete": 12
+ },
+ {
+  "id": "09261",
+  "grundschule": 82,
+  "supermarkt": 84,
+  "hausarzt": 93.2,
+  "apotheke": 87.8,
+  "miete": 12
+ },
+ {
+  "id": "09262",
+  "grundschule": 70.6,
+  "supermarkt": 86.5,
+  "hausarzt": 74.4,
+  "apotheke": 79.8,
+  "miete": 10
+ },
+ {
+  "id": "09263",
+  "grundschule": 73.1,
+  "supermarkt": 87.6,
+  "hausarzt": 92.6,
+  "apotheke": 75.8,
+  "miete": 9
+ },
+ {
+  "id": "09271",
+  "grundschule": 47.5,
+  "supermarkt": 60.3,
+  "hausarzt": 50.5,
+  "apotheke": 38,
+  "miete": 9
+ },
+ {
+  "id": "09272",
+  "grundschule": 34.7,
+  "supermarkt": 42.7,
+  "hausarzt": 39,
+  "apotheke": 24.8,
+  "miete": 8
+ },
+ {
+  "id": "09273",
+  "grundschule": 50.2,
+  "supermarkt": 56.5,
+  "hausarzt": 51.3,
+  "apotheke": 44.6,
+  "miete": 11
+ },
+ {
+  "id": "09274",
+  "grundschule": 48.1,
+  "supermarkt": 57,
+  "hausarzt": 55.2,
+  "apotheke": 45.8,
+  "miete": 10
+ },
+ {
+  "id": "09275",
+  "grundschule": 44.5,
+  "supermarkt": 52,
+  "hausarzt": 49.8,
+  "apotheke": 37.2,
+  "miete": 9
+ },
+ {
+  "id": "09276",
+  "grundschule": 47.8,
+  "supermarkt": 50.7,
+  "hausarzt": 47.8,
+  "apotheke": 37.7,
+  "miete": 8
+ },
+ {
+  "id": "09277",
+  "grundschule": 41,
+  "supermarkt": 51.5,
+  "hausarzt": 48.5,
+  "apotheke": 39.3,
+  "miete": 9
+ },
+ {
+  "id": "09278",
+  "grundschule": 42.7,
+  "supermarkt": 45,
+  "hausarzt": 46.6,
+  "apotheke": 31.8,
+  "miete": 9
+ },
+ {
+  "id": "09279",
+  "grundschule": 37.2,
+  "supermarkt": 50.2,
+  "hausarzt": 51.8,
+  "apotheke": 44.1,
+  "miete": 9
+ },
+ {
+  "id": "09361",
+  "grundschule": 79.9,
+  "supermarkt": 91.5,
+  "hausarzt": 85.7,
+  "apotheke": 72,
+  "miete": 10
+ },
+ {
+  "id": "09362",
+  "grundschule": 87.9,
+  "supermarkt": 94.8,
+  "hausarzt": 94.5,
+  "apotheke": 89.4,
+  "miete": 12
+ },
+ {
+  "id": "09363",
+  "grundschule": 81.1,
+  "supermarkt": 88.6,
+  "hausarzt": 79.8,
+  "apotheke": 75.3,
+  "miete": 9
+ },
+ {
+  "id": "09371",
+  "grundschule": 45,
+  "supermarkt": 47.7,
+  "hausarzt": 51.7,
+  "apotheke": 35.6,
+  "miete": 8
+ },
+ {
+  "id": "09372",
+  "grundschule": 39.7,
+  "supermarkt": 42.7,
+  "hausarzt": 42.6,
+  "apotheke": 29.3,
+  "miete": 8
+ },
+ {
+  "id": "09373",
+  "grundschule": 52.1,
+  "supermarkt": 47.1,
+  "hausarzt": 45.1,
+  "apotheke": 38.4,
+  "miete": 10
+ },
+ {
+  "id": "09374",
+  "grundschule": 52.7,
+  "supermarkt": 50.9,
+  "hausarzt": 57.2,
+  "apotheke": 36.6,
+  "miete": 7
+ },
+ {
+  "id": "09375",
+  "grundschule": 48.8,
+  "supermarkt": 52.3,
+  "hausarzt": 58.5,
+  "apotheke": 44.3,
+  "miete": 10
+ },
+ {
+  "id": "09376",
+  "grundschule": 48.1,
+  "supermarkt": 56.1,
+  "hausarzt": 54.8,
+  "apotheke": 43.3,
+  "miete": 9
+ },
+ {
+  "id": "09377",
+  "grundschule": 43.6,
+  "supermarkt": 49.9,
+  "hausarzt": 54.7,
+  "apotheke": 37,
+  "miete": 7
+ },
+ {
+  "id": "09461",
+  "grundschule": 81,
+  "supermarkt": 93.8,
+  "hausarzt": 92.8,
+  "apotheke": 90.9,
+  "miete": 11
+ },
+ {
+  "id": "09462",
+  "grundschule": 80.3,
+  "supermarkt": 87.6,
+  "hausarzt": 93.5,
+  "apotheke": 82.3,
+  "miete": 11
+ },
+ {
+  "id": "09463",
+  "grundschule": 82.2,
+  "supermarkt": 76.4,
+  "hausarzt": 79.3,
+  "apotheke": 71.5,
+  "miete": 8
+ },
+ {
+  "id": "09464",
+  "grundschule": 81,
+  "supermarkt": 89.6,
+  "hausarzt": 87.6,
+  "apotheke": 78.9,
+  "miete": 7
+ },
+ {
+  "id": "09471",
+  "grundschule": 49.7,
+  "supermarkt": 49.3,
+  "hausarzt": 59,
+  "apotheke": 43.3,
+  "miete": 10
+ },
+ {
+  "id": "09472",
+  "grundschule": 42.1,
+  "supermarkt": 43.4,
+  "hausarzt": 46.5,
+  "apotheke": 40.9,
+  "miete": 10
+ },
+ {
+  "id": "09473",
+  "grundschule": 46.7,
+  "supermarkt": 52.8,
+  "hausarzt": 58.5,
+  "apotheke": 48.1,
+  "miete": 8
+ },
+ {
+  "id": "09474",
+  "grundschule": 54.9,
+  "supermarkt": 54.3,
+  "hausarzt": 60.7,
+  "apotheke": 46.5,
+  "miete": 10
+ },
+ {
+  "id": "09475",
+  "grundschule": 53.8,
+  "supermarkt": 53.8,
+  "hausarzt": 51.1,
+  "apotheke": 40.4,
+  "miete": 7
+ },
+ {
+  "id": "09476",
+  "grundschule": 39.5,
+  "supermarkt": 40.1,
+  "hausarzt": 45.5,
+  "apotheke": 38.6,
+  "miete": 8
+ },
+ {
+  "id": "09477",
+  "grundschule": 51.4,
+  "supermarkt": 43.9,
+  "hausarzt": 58.4,
+  "apotheke": 41.3,
+  "miete": 9
+ },
+ {
+  "id": "09478",
+  "grundschule": 51.7,
+  "supermarkt": 51.3,
+  "hausarzt": 51.5,
+  "apotheke": 45.4,
+  "miete": 9
+ },
+ {
+  "id": "09479",
+  "grundschule": 52.7,
+  "supermarkt": 65.5,
+  "hausarzt": 69,
+  "apotheke": 53.1,
+  "miete": 7
+ },
+ {
+  "id": "09561",
+  "grundschule": 80.5,
+  "supermarkt": 76.7,
+  "hausarzt": 73.1,
+  "apotheke": 70.7,
+  "miete": 9
+ },
+ {
+  "id": "09562",
+  "grundschule": 90.8,
+  "supermarkt": 90.3,
+  "hausarzt": 94.4,
+  "apotheke": 90.2,
+  "miete": 11
+ },
+ {
+  "id": "09563",
+  "grundschule": 84.3,
+  "supermarkt": 90.4,
+  "hausarzt": 93.1,
+  "apotheke": 89.9,
+  "miete": 11
+ },
+ {
+  "id": "09564",
+  "grundschule": 90.2,
+  "supermarkt": 96.9,
+  "hausarzt": 96.4,
+  "apotheke": 94.6,
+  "miete": 11
+ },
+ {
+  "id": "09565",
+  "grundschule": 52.8,
+  "supermarkt": 85.5,
+  "hausarzt": 77.1,
+  "apotheke": 72.6,
+  "miete": 10
+ },
+ {
+  "id": "09571",
+  "grundschule": 53.1,
+  "supermarkt": 51.4,
+  "hausarzt": 56.7,
+  "apotheke": 44.1,
+  "miete": 9
+ },
+ {
+  "id": "09572",
+  "grundschule": 61.3,
+  "supermarkt": 62.7,
+  "hausarzt": 77.2,
+  "apotheke": 64.4,
+  "miete": 11
+ },
+ {
+  "id": "09573",
+  "grundschule": 52.7,
+  "supermarkt": 65.6,
+  "hausarzt": 75.4,
+  "apotheke": 63.6,
+  "miete": 10
+ },
+ {
+  "id": "09574",
+  "grundschule": 54.6,
+  "supermarkt": 61.5,
+  "hausarzt": 69.4,
+  "apotheke": 52.4,
+  "miete": 10
+ },
+ {
+  "id": "09575",
+  "grundschule": 47.9,
+  "supermarkt": 49.8,
+  "hausarzt": 54.7,
+  "apotheke": 47.5,
+  "miete": 9
+ },
+ {
+  "id": "09576",
+  "grundschule": 52.4,
+  "supermarkt": 54.5,
+  "hausarzt": 64.1,
+  "apotheke": 48.3,
+  "miete": 10
+ },
+ {
+  "id": "09577",
+  "grundschule": 41.1,
+  "supermarkt": 52.8,
+  "hausarzt": 52.6,
+  "apotheke": 43.2,
+  "miete": 9
+ },
+ {
+  "id": "09661",
+  "grundschule": 92,
+  "supermarkt": 92.2,
+  "hausarzt": 95.6,
+  "apotheke": 90.6,
+  "miete": 12
+ },
+ {
+  "id": "09662",
+  "grundschule": 89.1,
+  "supermarkt": 96.3,
+  "hausarzt": 92.9,
+  "apotheke": 94.8,
+  "miete": 9
+ },
+ {
+  "id": "09663",
+  "grundschule": 88.7,
+  "supermarkt": 95.2,
+  "hausarzt": 92.9,
+  "apotheke": 88.2,
+  "miete": 12
+ },
+ {
+  "id": "09671",
+  "grundschule": 63.5,
+  "supermarkt": 65.8,
+  "hausarzt": 72.1,
+  "apotheke": 60.9,
+  "miete": 10
+ },
+ {
+  "id": "09672",
+  "grundschule": 39.8,
+  "supermarkt": 48.5,
+  "hausarzt": 56.9,
+  "apotheke": 39.6,
+  "miete": 8
+ },
+ {
+  "id": "09673",
+  "grundschule": 48.2,
+  "supermarkt": 48,
+  "hausarzt": 49.9,
+  "apotheke": 40.5,
+  "miete": 8
+ },
+ {
+  "id": "09674",
+  "grundschule": 37.8,
+  "supermarkt": 41.7,
+  "hausarzt": 47.9,
+  "apotheke": 38.2,
+  "miete": 8
+ },
+ {
+  "id": "09675",
+  "grundschule": 53.8,
+  "supermarkt": 55,
+  "hausarzt": 57.4,
+  "apotheke": 46.1,
+  "miete": 9
+ },
+ {
+  "id": "09676",
+  "grundschule": 62.6,
+  "supermarkt": 67.3,
+  "hausarzt": 74.8,
+  "apotheke": 62.3,
+  "miete": 10
+ },
+ {
+  "id": "09677",
+  "grundschule": 54.3,
+  "supermarkt": 46.9,
+  "hausarzt": 51.3,
+  "apotheke": 37.6,
+  "miete": 8
+ },
+ {
+  "id": "09678",
+  "grundschule": 47.4,
+  "supermarkt": 50.7,
+  "hausarzt": 57.1,
+  "apotheke": 43.5,
+  "miete": 8
+ },
+ {
+  "id": "09679",
+  "grundschule": 60.9,
+  "supermarkt": 59.4,
+  "hausarzt": 73.6,
+  "apotheke": 53.1,
+  "miete": 11
+ },
+ {
+  "id": "09761",
+  "grundschule": 95.4,
+  "supermarkt": 97.6,
+  "hausarzt": 98.6,
+  "apotheke": 94.3,
+  "miete": 13
+ },
+ {
+  "id": "09762",
+  "grundschule": 88.9,
+  "supermarkt": 96.1,
+  "hausarzt": 81.3,
+  "apotheke": 73.6,
+  "miete": 11
+ },
+ {
+  "id": "09763",
+  "grundschule": 85.2,
+  "supermarkt": 92.9,
+  "hausarzt": 90.8,
+  "apotheke": 87.1,
+  "miete": 11
+ },
+ {
+  "id": "09764",
+  "grundschule": 84,
+  "supermarkt": 81.3,
+  "hausarzt": 87.1,
+  "apotheke": 86,
+  "miete": 12
+ },
+ {
+  "id": "09771",
+  "grundschule": 51.6,
+  "supermarkt": 58.1,
+  "hausarzt": 55.5,
+  "apotheke": 42.7,
+  "miete": 11
+ },
+ {
+  "id": "09772",
+  "grundschule": 65.4,
+  "supermarkt": 66.1,
+  "hausarzt": 67.1,
+  "apotheke": 56,
+  "miete": 12
+ },
+ {
+  "id": "09773",
+  "grundschule": 43,
+  "supermarkt": 54.8,
+  "hausarzt": 55.3,
+  "apotheke": 39.2,
+  "miete": 10
+ },
+ {
+  "id": "09774",
+  "grundschule": 55.9,
+  "supermarkt": 56,
+  "hausarzt": 58.2,
+  "apotheke": 44.9,
+  "miete": 10
+ },
+ {
+  "id": "09775",
+  "grundschule": 77.1,
+  "supermarkt": 76.7,
+  "hausarzt": 72,
+  "apotheke": 65.3,
+  "miete": 12
+ },
+ {
+  "id": "09776",
+  "grundschule": 63.7,
+  "supermarkt": 65.5,
+  "hausarzt": 68.6,
+  "apotheke": 54.5,
+  "miete": 12
+ },
+ {
+  "id": "09777",
+  "grundschule": 49.6,
+  "supermarkt": 56.1,
+  "hausarzt": 54.8,
+  "apotheke": 41.8,
+  "miete": 11
+ },
+ {
+  "id": "09778",
+  "grundschule": 52.2,
+  "supermarkt": 58.7,
+  "hausarzt": 52.7,
+  "apotheke": 42.1,
+  "miete": 11
+ },
+ {
+  "id": "09779",
+  "grundschule": 53.3,
+  "supermarkt": 53.9,
+  "hausarzt": 49.7,
+  "apotheke": 38.6,
+  "miete": 10
+ },
+ {
+  "id": "09780",
+  "grundschule": 56.6,
+  "supermarkt": 65.8,
+  "hausarzt": 63.4,
+  "apotheke": 45.9,
+  "miete": 11
+ },
+ {
+  "id": "10",
+  "grundschule": 62.5,
+  "supermarkt": 65.4,
+  "hausarzt": 73.4,
+  "apotheke": 66,
+  "miete": 9
+ },
+ {
+  "id": "10041",
+  "grundschule": 75.9,
+  "supermarkt": 80.1,
+  "hausarzt": 86.3,
+  "apotheke": 78.3,
+  "miete": 9
+ },
+ {
+  "id": "10042",
+  "grundschule": 45.5,
+  "supermarkt": 39.5,
+  "hausarzt": 47.7,
+  "apotheke": 43.3,
+  "miete": 9
+ },
+ {
+  "id": "10043",
+  "grundschule": 68.5,
+  "supermarkt": 73,
+  "hausarzt": 79.1,
+  "apotheke": 69.5,
+  "miete": 8
+ },
+ {
+  "id": "10044",
+  "grundschule": 64,
+  "supermarkt": 63.5,
+  "hausarzt": 74.2,
+  "apotheke": 68.3,
+  "miete": 9
+ },
+ {
+  "id": "10045",
+  "grundschule": 54.6,
+  "supermarkt": 59.2,
+  "hausarzt": 68.4,
+  "apotheke": 58,
+  "miete": 9
+ },
+ {
+  "id": "10046",
+  "grundschule": 34.2,
+  "supermarkt": 45.2,
+  "hausarzt": 54.1,
+  "apotheke": 50.9,
+  "miete": 8
+ },
+ {
+  "id": "11",
+  "grundschule": 95.1,
+  "supermarkt": 98.1,
+  "hausarzt": 97.1,
+  "apotheke": 94.2,
+  "miete": 17
+ },
+ {
+  "id": "11000",
+  "grundschule": 95.1,
+  "supermarkt": 98.1,
+  "hausarzt": 97.1,
+  "apotheke": 94.2,
+  "miete": 17
+ },
+ {
+  "id": "12",
+  "grundschule": 56.5,
+  "supermarkt": 66.1,
+  "hausarzt": 63.1,
+  "apotheke": 53.5,
+  "miete": 10
+ },
+ {
+  "id": "12051",
+  "grundschule": 66.9,
+  "supermarkt": 84.1,
+  "hausarzt": 78.4,
+  "apotheke": 71.8,
+  "miete": 9
+ },
+ {
+  "id": "12052",
+  "grundschule": 81.8,
+  "supermarkt": 84.8,
+  "hausarzt": 86.8,
+  "apotheke": 76.4,
+  "miete": 8
+ },
+ {
+  "id": "12053",
+  "grundschule": 81.1,
+  "supermarkt": 85.8,
+  "hausarzt": 83.5,
+  "apotheke": 80.8,
+  "miete": 7
+ },
+ {
+  "id": "12054",
+  "grundschule": 90.5,
+  "supermarkt": 91.4,
+  "hausarzt": 91.2,
+  "apotheke": 80.8,
+  "miete": 13
+ },
+ {
+  "id": "12060",
+  "grundschule": 52.3,
+  "supermarkt": 67.1,
+  "hausarzt": 61,
+  "apotheke": 51.5,
+  "miete": 10
+ },
+ {
+  "id": "12061",
+  "grundschule": 46.2,
+  "supermarkt": 60.7,
+  "hausarzt": 56.8,
+  "apotheke": 41.5,
+  "miete": 12
+ },
+ {
+  "id": "12062",
+  "grundschule": 44.1,
+  "supermarkt": 49.8,
+  "hausarzt": 53.4,
+  "apotheke": 44,
+  "miete": 6
+ },
+ {
+  "id": "12063",
+  "grundschule": 50.9,
+  "supermarkt": 64,
+  "hausarzt": 63.4,
+  "apotheke": 51.1,
+  "miete": 10
+ },
+ {
+  "id": "12064",
+  "grundschule": 51.6,
+  "supermarkt": 63.9,
+  "hausarzt": 52.8,
+  "apotheke": 48.2,
+  "miete": 9
+ },
+ {
+  "id": "12065",
+  "grundschule": 62,
+  "supermarkt": 68.8,
+  "hausarzt": 66.7,
+  "apotheke": 58.3,
+  "miete": 12
+ },
+ {
+  "id": "12066",
+  "grundschule": 55.5,
+  "supermarkt": 66.8,
+  "hausarzt": 57.9,
+  "apotheke": 55.8,
+  "miete": 7
+ },
+ {
+  "id": "12067",
+  "grundschule": 48.2,
+  "supermarkt": 61.7,
+  "hausarzt": 61.8,
+  "apotheke": 51.9,
+  "miete": 9
+ },
+ {
+  "id": "12068",
+  "grundschule": 48.9,
+  "supermarkt": 53.6,
+  "hausarzt": 51,
+  "apotheke": 44.5,
+  "miete": 8
+ },
+ {
+  "id": "12069",
+  "grundschule": 51.3,
+  "supermarkt": 63.3,
+  "hausarzt": 62.1,
+  "apotheke": 43.6,
+  "miete": 11
+ },
+ {
+  "id": "12070",
+  "grundschule": 48.7,
+  "supermarkt": 56.3,
+  "hausarzt": 57.8,
+  "apotheke": 52.7,
+  "miete": 7
+ },
+ {
+  "id": "12071",
+  "grundschule": 42.3,
+  "supermarkt": 52.3,
+  "hausarzt": 51.1,
+  "apotheke": 38.6,
+  "miete": 6
+ },
+ {
+  "id": "12072",
+  "grundschule": 51.5,
+  "supermarkt": 63.3,
+  "hausarzt": 55,
+  "apotheke": 47.6,
+  "miete": 9
+ },
+ {
+  "id": "12073",
+  "grundschule": 59.5,
+  "supermarkt": 57.8,
+  "hausarzt": 57.6,
+  "apotheke": 50.5,
+  "miete": 7
+ },
+ {
+  "id": "13",
+  "grundschule": 57.2,
+  "supermarkt": 66.9,
+  "hausarzt": 64.7,
+  "apotheke": 56,
+  "miete": 9
+ },
+ {
+  "id": "13003",
+  "grundschule": 88.2,
+  "supermarkt": 96,
+  "hausarzt": 93.4,
+  "apotheke": 87.3,
+  "miete": 11
+ },
+ {
+  "id": "13004",
+  "grundschule": 78.6,
+  "supermarkt": 94,
+  "hausarzt": 79.1,
+  "apotheke": 79.2,
+  "miete": 9
+ },
+ {
+  "id": "13071",
+  "grundschule": 54.5,
+  "supermarkt": 64.4,
+  "hausarzt": 59.4,
+  "apotheke": 53,
+  "miete": 7
+ },
+ {
+  "id": "13072",
+  "grundschule": 46.7,
+  "supermarkt": 53.5,
+  "hausarzt": 53.5,
+  "apotheke": 46.1,
+  "miete": 9
+ },
+ {
+  "id": "13073",
+  "grundschule": 52.6,
+  "supermarkt": 67.3,
+  "hausarzt": 67.5,
+  "apotheke": 54,
+  "miete": 9
+ },
+ {
+  "id": "13074",
+  "grundschule": 52.6,
+  "supermarkt": 58.9,
+  "hausarzt": 58.6,
+  "apotheke": 44.7,
+  "miete": 8
+ },
+ {
+  "id": "13075",
+  "grundschule": 54.5,
+  "supermarkt": 63.1,
+  "hausarzt": 63.7,
+  "apotheke": 54.2,
+  "miete": 8
+ },
+ {
+  "id": "13076",
+  "grundschule": 42.3,
+  "supermarkt": 52.1,
+  "hausarzt": 50.8,
+  "apotheke": 41,
+  "miete": 8
+ },
+ {
+  "id": "14",
+  "grundschule": 67.8,
+  "supermarkt": 73.9,
+  "hausarzt": 75.2,
+  "apotheke": 66,
+  "miete": 7
+ },
+ {
+  "id": "14511",
+  "grundschule": 85.6,
+  "supermarkt": 87.8,
+  "hausarzt": 89,
+  "apotheke": 82.5,
+  "miete": 6
+ },
+ {
+  "id": "14521",
+  "grundschule": 56,
+  "supermarkt": 66.3,
+  "hausarzt": 65.3,
+  "apotheke": 54.1,
+  "miete": 6
+ },
+ {
+  "id": "14522",
+  "grundschule": 52.1,
+  "supermarkt": 58.9,
+  "hausarzt": 61.2,
+  "apotheke": 51.2,
+  "miete": 6
+ },
+ {
+  "id": "14523",
+  "grundschule": 62.1,
+  "supermarkt": 67.8,
+  "hausarzt": 63.8,
+  "apotheke": 56.6,
+  "miete": 6
+ },
+ {
+  "id": "14524",
+  "grundschule": 60.5,
+  "supermarkt": 72.3,
+  "hausarzt": 74,
+  "apotheke": 59,
+  "miete": 6
+ },
+ {
+  "id": "14612",
+  "grundschule": 91.5,
+  "supermarkt": 94.2,
+  "hausarzt": 94.4,
+  "apotheke": 89.9,
+  "miete": 9
+ },
+ {
+  "id": "14625",
+  "grundschule": 52.8,
+  "supermarkt": 57.3,
+  "hausarzt": 61.8,
+  "apotheke": 46.8,
+  "miete": 6
+ },
+ {
+  "id": "14626",
+  "grundschule": 53.8,
+  "supermarkt": 62.3,
+  "hausarzt": 67.6,
+  "apotheke": 54.7,
+  "miete": 6
+ },
+ {
+  "id": "14627",
+  "grundschule": 55.1,
+  "supermarkt": 63.5,
+  "hausarzt": 67.9,
+  "apotheke": 52.8,
+  "miete": 7
+ },
+ {
+  "id": "14628",
+  "grundschule": 51.4,
+  "supermarkt": 60.2,
+  "hausarzt": 64,
+  "apotheke": 49.8,
+  "miete": 7
+ },
+ {
+  "id": "14713",
+  "grundschule": 92.6,
+  "supermarkt": 96,
+  "hausarzt": 96.1,
+  "apotheke": 93.8,
+  "miete": 10
+ },
+ {
+  "id": "14729",
+  "grundschule": 55.4,
+  "supermarkt": 61.8,
+  "hausarzt": 64.6,
+  "apotheke": 52.5,
+  "miete": 7
+ },
+ {
+  "id": "14730",
+  "grundschule": 56.9,
+  "supermarkt": 62.4,
+  "hausarzt": 59.6,
+  "apotheke": 52.9,
+  "miete": 7
+ },
+ {
+  "id": "15",
+  "grundschule": 63.7,
+  "supermarkt": 70.3,
+  "hausarzt": 71.2,
+  "apotheke": 61.5,
+  "miete": 7
+ },
+ {
+  "id": "15001",
+  "grundschule": 75.5,
+  "supermarkt": 90.2,
+  "hausarzt": 81.8,
+  "apotheke": 76.6,
+  "miete": 7
+ },
+ {
+  "id": "15002",
+  "grundschule": 92.6,
+  "supermarkt": 96.4,
+  "hausarzt": 95.6,
+  "apotheke": 92.7,
+  "miete": 8
+ },
+ {
+  "id": "15003",
+  "grundschule": 89.7,
+  "supermarkt": 95.7,
+  "hausarzt": 93.6,
+  "apotheke": 90,
+  "miete": 7
+ },
+ {
+  "id": "15081",
+  "grundschule": 47.1,
+  "supermarkt": 46.4,
+  "hausarzt": 49.4,
+  "apotheke": 40.9,
+  "miete": 6
+ },
+ {
+  "id": "15082",
+  "grundschule": 55.5,
+  "supermarkt": 66.9,
+  "hausarzt": 71.2,
+  "apotheke": 55.1,
+  "miete": 7
+ },
+ {
+  "id": "15083",
+  "grundschule": 54.3,
+  "supermarkt": 56.8,
+  "hausarzt": 57.5,
+  "apotheke": 45,
+  "miete": 6
+ },
+ {
+  "id": "15084",
+  "grundschule": 58,
+  "supermarkt": 63.6,
+  "hausarzt": 65,
+  "apotheke": 55.7,
+  "miete": 6
+ },
+ {
+  "id": "15085",
+  "grundschule": 65.9,
+  "supermarkt": 73.6,
+  "hausarzt": 73.2,
+  "apotheke": 60.9,
+  "miete": 7
+ },
+ {
+  "id": "15086",
+  "grundschule": 44.1,
+  "supermarkt": 55.6,
+  "hausarzt": 51.3,
+  "apotheke": 41.7,
+  "miete": 7
+ },
+ {
+  "id": "15087",
+  "grundschule": 56.7,
+  "supermarkt": 58.1,
+  "hausarzt": 63.7,
+  "apotheke": 53.4,
+  "miete": 6
+ },
+ {
+  "id": "15088",
+  "grundschule": 48.5,
+  "supermarkt": 54,
+  "hausarzt": 60.2,
+  "apotheke": 43.7,
+  "miete": 7
+ },
+ {
+  "id": "15089",
+  "grundschule": 60.7,
+  "supermarkt": 71.3,
+  "hausarzt": 75.5,
+  "apotheke": 61.1,
+  "miete": 6
+ },
+ {
+  "id": "15090",
+  "grundschule": 51,
+  "supermarkt": 61.8,
+  "hausarzt": 58.6,
+  "apotheke": 51.3,
+  "miete": 7
+ },
+ {
+  "id": "15091",
+  "grundschule": 49.8,
+  "supermarkt": 55.4,
+  "hausarzt": 57.3,
+  "apotheke": 49.9,
+  "miete": 7
+ },
+ {
+  "id": "16",
+  "grundschule": 62.1,
+  "supermarkt": 67.2,
+  "hausarzt": 66.2,
+  "apotheke": 57.8,
+  "miete": 7
+ },
+ {
+  "id": "16051",
+  "grundschule": 84,
+  "supermarkt": 88.7,
+  "hausarzt": 85.5,
+  "apotheke": 81.7,
+  "miete": 9
+ },
+ {
+  "id": "16052",
+  "grundschule": 83.4,
+  "supermarkt": 86.6,
+  "hausarzt": 86.4,
+  "apotheke": 79.3,
+  "miete": 6
+ },
+ {
+  "id": "16053",
+  "grundschule": 81.4,
+  "supermarkt": 93.4,
+  "hausarzt": 89.4,
+  "apotheke": 84.3,
+  "miete": 11
+ },
+ {
+  "id": "16054",
+  "grundschule": 68.3,
+  "supermarkt": 78.9,
+  "hausarzt": 82.8,
+  "apotheke": 63.3,
+  "miete": 7
+ },
+ {
+  "id": "16055",
+  "grundschule": 85.8,
+  "supermarkt": 91,
+  "hausarzt": 88.2,
+  "apotheke": 82.6,
+  "miete": 9
+ },
+ {
+  "id": "16061",
+  "grundschule": 53.1,
+  "supermarkt": 51.9,
+  "hausarzt": 55.6,
+  "apotheke": 43.4,
+  "miete": 7
+ },
+ {
+  "id": "16062",
+  "grundschule": 62.5,
+  "supermarkt": 69.7,
+  "hausarzt": 70.3,
+  "apotheke": 60.2,
+  "miete": 6
+ },
+ {
+  "id": "16063",
+  "grundschule": 55.3,
+  "supermarkt": 64.4,
+  "hausarzt": 56.8,
+  "apotheke": 48.2,
+  "miete": 7
+ },
+ {
+  "id": "16064",
+  "grundschule": 67.8,
+  "supermarkt": 67.5,
+  "hausarzt": 68.8,
+  "apotheke": 50.7,
+  "miete": 6
+ },
+ {
+  "id": "16065",
+  "grundschule": 46.6,
+  "supermarkt": 61.7,
+  "hausarzt": 54.4,
+  "apotheke": 47,
+  "miete": 6
+ },
+ {
+  "id": "16066",
+  "grundschule": 51.8,
+  "supermarkt": 62.9,
+  "hausarzt": 56.8,
+  "apotheke": 49.9,
+  "miete": 7
+ },
+ {
+  "id": "16067",
+  "grundschule": 63.5,
+  "supermarkt": 68.8,
+  "hausarzt": 68.4,
+  "apotheke": 55.7,
+  "miete": 7
+ },
+ {
+  "id": "16068",
+  "grundschule": 50.2,
+  "supermarkt": 53.9,
+  "hausarzt": 52.6,
+  "apotheke": 48.3,
+  "miete": 7
+ },
+ {
+  "id": "16069",
+  "grundschule": 39.1,
+  "supermarkt": 46.4,
+  "hausarzt": 46.6,
+  "apotheke": 36.2,
+  "miete": 7
+ },
+ {
+  "id": "16070",
+  "grundschule": 64.8,
+  "supermarkt": 67.7,
+  "hausarzt": 66,
+  "apotheke": 55.7,
+  "miete": 8
+ },
+ {
+  "id": "16071",
+  "grundschule": 49.9,
+  "supermarkt": 43.8,
+  "hausarzt": 52.8,
+  "apotheke": 40.1,
+  "miete": 8
+ },
+ {
+  "id": "16072",
+  "grundschule": 57.8,
+  "supermarkt": 60.4,
+  "hausarzt": 63.9,
+  "apotheke": 56,
+  "miete": 7
+ },
+ {
+  "id": "16073",
+  "grundschule": 59.4,
+  "supermarkt": 62.2,
+  "hausarzt": 64.1,
+  "apotheke": 60.4,
+  "miete": 7
+ },
+ {
+  "id": "16074",
+  "grundschule": 53.3,
+  "supermarkt": 52.7,
+  "hausarzt": 54,
+  "apotheke": 47.5,
+  "miete": 7
+ },
+ {
+  "id": "16075",
+  "grundschule": 43.8,
+  "supermarkt": 51.6,
+  "hausarzt": 50.8,
+  "apotheke": 44.7,
+  "miete": 7
+ },
+ {
+  "id": "16076",
+  "grundschule": 50.2,
+  "supermarkt": 55.1,
+  "hausarzt": 58.6,
+  "apotheke": 48.7,
+  "miete": 6
+ },
+ {
+  "id": "16077",
+  "grundschule": 57.8,
+  "supermarkt": 61.7,
+  "hausarzt": 60.8,
+  "apotheke": 54.7,
+  "miete": 6
+ },
+ {
+  "id": "de",
+  "grundschule": 73.8,
+  "supermarkt": 75.5,
+  "hausarzt": 75.9,
+  "apotheke": 67.3,
+  "miete": 11
+ },
+ {
+  "id": "jahre",
+  "grundschule": "2023",
+  "supermarkt": "2023",
+  "hausarzt": "2023",
+  "apotheke": "2023",
+  "miete": "2024"
+ }
+]

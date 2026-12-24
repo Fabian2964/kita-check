@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { karte, kreise, kreisname, liesCsv } from "../werkzeug/aufbereiten.mjs";
+import { familie, karte, kreise, kreisname, liesCsv } from "../werkzeug/aufbereiten.mjs";
 
 // Fiktive Beispieldaten
 const KOPF = '"RS";"NAME";"bk_u3";"ant_bk_u3";"bk_1bu2";"ant_bk_1bu2";"bk_2bu3";"ant_bk_2bu3";"bk_3bu6";"ant_bk_3bu6"';
@@ -47,4 +47,16 @@ test("erkennt Nachbarn und Ländergrenzen", () => {
   assert.deepEqual(k.map(x => x.nachbarn), [["01002"], ["01001", "02000"], ["01002"], undefined]);
   assert.equal(k[3].d, "M200 100l0 -100");
   assert.deepEqual(k[3].masse, [300, 100]);
+});
+
+test("baut Alltagswerte je Kreis, Land und Deutschland", () => {
+  const roh = werte => ({ miete: { jahr: "2024", grenzen: [3, 50], daten: Object.entries(werte)
+    .map(([id, Wert]) => ({ "Schlüssel": id, Raumbezug: id === "1" ? "BU" : id.length === 2 ? "BL" : "KRE", Wert })) } });
+  const alle = { "06435": 10.04, "06434": 12, "06": 11, "1": 9 };
+  assert.deepEqual(familie(roh(alle), ["06415", "06434", "06435"]), [
+    { id: "06", miete: 11 }, { id: "06415", miete: 10, gemeinsam: true }, { id: "06434", miete: 12 },
+    { id: "06435", miete: 10, gemeinsam: true }, { id: "de", miete: 9 }, { id: "jahre", miete: "2024" }]);
+  // INKAR meldet fehlende Werte zum Teil als 0.
+  assert.throws(() => familie(roh({ ...alle, "06434": 0 }), ["06434"]), /unplausibel/);
+  assert.throws(() => familie(roh(alle), ["06433"]), /06433: miete fehlt/);
 });

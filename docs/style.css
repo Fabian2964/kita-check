@@ -62,6 +62,12 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .spur{grid-column:1/-1;height:8px;border-radius:4px;background:var(--feld);overflow:hidden}
 .spur span{display:block;height:100%;border-radius:4px;background:var(--neutral)}
 .eigen .spur span{background:var(--blau)}
+.spur{position:relative}
+.mit-marke .spur{overflow:visible}
+.spur i{position:absolute;top:-3px;width:3px;height:14px;margin-left:-1px;border-radius:2px;background:var(--text);box-shadow:0 0 0 1px var(--karte)}
+.balken small{font-size:14px;font-weight:400;color:var(--grau);white-space:nowrap}
+.abschnitt{margin:8px 0 12px}
+#gemeinsam{margin:0 4px 16px}
 
 /* Karte */
 #landkarte{display:block;width:100%;max-height:560px;margin:4px 0 12px}

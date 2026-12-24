@@ -14,7 +14,7 @@
 <main>
 <header>
   <h1>Wie viele Kinder haben in meinem Kreis einen Kitaplatz?</h1>
-  <p>So viele Kinder werden bei Ihnen in Kita oder Tagespflege betreut. Ohne Anmeldung, nichts verlässt Ihr Gerät.</p>
+  <p>So viele Kinder werden bei Ihnen in Kita oder Tagespflege betreut. Dazu: was Sie zu Fuß erreichen und was Wohnen kostet. Ohne Anmeldung, nichts verlässt Ihr Gerät.</p>
 </header>
 <p id="warnung" class="karte warnung" role="status" hidden>Diese Daten sind älter als vorgesehen. Bitte nutzen Sie das Ergebnis nur als Anhaltspunkt.</p>
 <form id="form" autocomplete="off" novalidate>
@@ -68,6 +68,26 @@
   </div>
 </section>
 </div>
+<h2 id="alltag" class="abschnitt"></h2>
+<div class="spalten">
+<section aria-labelledby="wege-titel">
+  <div class="karte">
+    <h3 id="wege-titel">Zu Fuß erreichbar</h3>
+    <p>So viele Menschen haben es höchstens einen Kilometer weit:</p>
+    <ul id="wege" class="balken"></ul>
+    <p class="hinweis">Der Strich zeigt den Wert für Deutschland. Stand <span id="wege-stand"></span>.</p>
+  </div>
+</section>
+<section aria-labelledby="miete-titel">
+  <div class="karte">
+    <h3 id="miete-titel">Miete bei neuem Vertrag</h3>
+    <p>Durchschnittliche Kaltmiete je Quadratmeter in Wohnungsanzeigen, ohne Neubau:</p>
+    <ul id="miete" class="balken"></ul>
+    <p class="hinweis">Wohnungen mit 40 bis 100 Quadratmetern. Günstige Wohnungen stehen seltener im Internet. Stand <span id="miete-stand"></span>.</p>
+  </div>
+</section>
+</div>
+<p id="gemeinsam" class="hinweis" hidden>Hanau und der Main-Kinzig-Kreis sind erst seit 2026 getrennt. Wege und Miete gelten für beide zusammen.</p>
 <div class="spalten">
 <section aria-labelledby="land-titel">
   <div class="karte">
@@ -95,6 +115,8 @@
   <p><strong>Eine Quote ist kein Zeugnis.</strong> Ein niedriger Wert kann an fehlenden Plätzen liegen, aber auch daran, dass Eltern ihr Kind später anmelden. Freie Plätze, Wartelisten, Gebühren und die Qualität einzelner Kitas zeigt die Statistik nicht. Fragen Sie dafür Ihr Jugendamt.</p>
   <p>Ganztags heißt hier: mehr als sieben Stunden durchgehend am Tag. Für Ein- und Zweijährige gibt es diesen Wert nur für alle unter drei Jahren zusammen.</p>
   <p>Was Eltern wünschen, stammt aus einer Befragung des Deutschen Jugendinstituts von 2025 mit rund 3.500 bis 3.800 Eltern je Altersjahr. Die Werte sind gerundet und für kleine Länder ungenauer. Wer schon einen Platz hat, zählt mit. Daneben stehen die amtlichen Quoten. Beide Zahlen haben verschiedene Quellen und Zeitpunkte, der Abstand ist deshalb nur ein Anhaltspunkt. Die Zahl der Kinder je Fachkraft rechnet Arbeits- und Betreuungszeiten ein, ohne die Kita-Leitung. Urlaub und Krankheit sind nicht abgezogen.</p>
+  <p>Wege und Mieten berechnet das BBSR. Die Wege gelten für alle Einwohner, nicht nur für Familien, und folgen den Fußwegen in einem Raster von 100 Metern. Das überschätzt die Anteile laut BBSR im Schnitt um rund drei Prozentpunkte. Die Mieten sind auf ganze Euro gerundet.</p>
+  <p>Spielplätze, Schulen und Kinderärzte je Kreis zeigen wir nicht als Zahl. Zu Spielplätzen haben wir keine amtliche bundesweite Statistik gefunden. Bei Schulen fehlt in unserer Quelle Nordrhein-Westfalen, bei Kinderärzten sind Werte teils geschätzt.</p>
   <p>Nachbarkreise haben eine gemeinsame Grenze. Die Karte teilt alle Kreise in fünf etwa gleich große Gruppen.</p>
   <ul id="quellen"></ul>
 </details>
