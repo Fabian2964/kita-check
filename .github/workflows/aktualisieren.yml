@@ -19,6 +19,9 @@ jobs:
         with:
           node-version: 22
       - run: node werkzeug/laden.mjs
+        env:
+          # Der INKAR-Server schickt ein Zwischenzertifikat nicht mit. Die Prüfung der Verbindung bleibt an.
+          NODE_EXTRA_CA_CERTS: werkzeug/inkar-kette.pem
       - run: npm test
       - run: npm run pruefen
       - run: |
