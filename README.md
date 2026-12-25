@@ -18,7 +18,7 @@ Quellen mit Lizenz, Stand und zulässigem Alter stehen in `docs/daten/quellen.js
 
 Hauptquelle sind die CSV-Dateien hinter den [Kita-Karten der Statistischen Ämter](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Soziales/Kindertagesbetreuung/kindertagesbetreuung-karte.html), Stichtag 1. März, jährlich neu gegen Jahresende. Eine offizielle Schnittstelle ist das nicht: Ändert sich der Aufbau, bricht `werkzeug/laden.mjs` ab und die alte Fassung bleibt online.
 
-Wege und Mieten kommen aus [INKAR](https://www.inkar.de/) des BBSR, über die Schnittstelle hinter der Anwendung. Sie ist nicht dokumentiert. Fällt sie aus oder ändert sich der Aufbau, warnt `werkzeug/laden.mjs`, die alte Fassung bleibt stehen und die Kitadaten werden trotzdem aktualisiert. Die Bundeswerte sind mit den [BBSR-Analysen 01/2025](https://epflicht.ulb.uni-bonn.de/download/pdf/786806) abgeglichen.
+Wege und Mieten kommen aus [INKAR](https://www.inkar.de/) des BBSR, über die Schnittstelle hinter der Anwendung. Sie ist nicht dokumentiert. Fällt sie aus oder ändert sich der Aufbau, warnt `werkzeug/laden.mjs`, die alte Fassung bleibt stehen und die Kitadaten werden trotzdem aktualisiert. Der Server schickt ein Zwischenzertifikat nicht mit, `werkzeug/inkar-kette.pem` ergänzt es (lokal: `NODE_EXTRA_CA_CERTS=werkzeug/inkar-kette.pem npm run daten`). Die Bundeswerte sind mit den [BBSR-Analysen 01/2025](https://epflicht.ulb.uni-bonn.de/download/pdf/786806) abgeglichen.
 
 Geprüft und nicht aufgenommen (24. Dezember 2026):
 
